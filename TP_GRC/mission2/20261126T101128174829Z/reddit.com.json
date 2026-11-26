@@ -1,0 +1,54 @@
+{
+  "group": "regular",
+  "domain": "reddit.com",
+  "tranco_rank": 111,
+  "measured_utc": "2026-11-26T10:11:58.873324+00:00",
+  "website": "https://www.reddit.com/",
+  "final_url": "https://www.reddit.com/?solution=5b22b670949f78fa5b22b670949f78fa&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331cc24024073f9ff6a16f258383ea4ad94&jsc_orig_r=",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 2,
+  "first_party_requests": 2,
+  "third_party_requests": 0,
+  "distinct_third_party_domains": 0,
+  "tracker_matches": 0,
+  "cookies_sampled_utc": "2026-11-26T10:12:04.181741+00:00",
+  "total_cookies": 2,
+  "first_party_cookies": 2,
+  "third_party_cookies": 0,
+  "session_cookies": 0,
+  "persistent_cookies": 2,
+  "median_remaining_lifetime_seconds": 34559995.07,
+  "max_remaining_lifetime_seconds": 34559995.17,
+  "third_party_domains": [],
+  "requests": [
+    {
+      "url": "https://www.reddit.com/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.reddit.com/?solution=5b22b670949f78fa5b22b670949f78fa&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331cc24024073f9ff6a16f258383ea4ad94&jsc_orig_r=",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    }
+  ],
+  "cookies": [
+    {
+      "name": "edgebucket",
+      "domain": ".reddit.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-31T10:11:59.151055+00:00"
+    },
+    {
+      "name": "csv",
+      "domain": ".reddit.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-31T10:11:59.356603+00:00"
+    }
+  ]
+}

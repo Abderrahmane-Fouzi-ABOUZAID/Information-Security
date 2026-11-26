@@ -1,0 +1,1379 @@
+{
+  "group": "tranco",
+  "domain": "uncrate.com",
+  "tranco_rank": 63766,
+  "measured_utc": "2026-11-26T10:12:28.405197+00:00",
+  "website": "https://uncrate.com/",
+  "final_url": "https://uncrate.com/",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 156,
+  "first_party_requests": 19,
+  "third_party_requests": 137,
+  "distinct_third_party_domains": 36,
+  "tracker_matches": 54,
+  "cookies_sampled_utc": "2026-11-26T10:12:34.846851+00:00",
+  "total_cookies": 54,
+  "first_party_cookies": 22,
+  "third_party_cookies": 32,
+  "session_cookies": 3,
+  "persistent_cookies": 51,
+  "median_remaining_lifetime_seconds": 23327723.75,
+  "max_remaining_lifetime_seconds": 34559997.53,
+  "third_party_domains": [
+    "33across.com",
+    "acsbapp.com",
+    "aditude.cloud",
+    "aditude.io",
+    "adsrvr.org",
+    "ams-pageview-public.s3.amazonaws.com",
+    "casalemedia.com",
+    "cloudflare.com",
+    "criteo.com",
+    "crwdcntrl.net",
+    "dn0qt3r0xannq.cloudfront.net",
+    "doubleclick.net",
+    "eu-1-id5-sync.com",
+    "facebook.net",
+    "getgobot.com",
+    "google.co.ma",
+    "google.com",
+    "googlesyndication.com",
+    "googletagmanager.com",
+    "htlbid.com",
+    "id5-sync.com",
+    "id5-tech.io",
+    "jsdelivr.net",
+    "liadm.com",
+    "pippio.com",
+    "pubmatic.com",
+    "quantcount.com",
+    "quantserve.com",
+    "rlcdn.com",
+    "rubiconproject.com",
+    "scorecardresearch.com",
+    "shopify.com",
+    "shopifycdn.com",
+    "skimresources.com",
+    "uncrate.myshopify.com",
+    "yahoo.com"
+  ],
+  "requests": [
+    {
+      "url": "https://uncrate.com/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://htlbid.com/v3/uncrate.com/htlbid.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://htlbid.com/v3/uncrate.com/htlbid.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://uncrate.com/css/min.css?v=419",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=G-7FX0708L71",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/fixed-header-logo.png?ver=040818",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/uncrate-family.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/uncrate-logo-r.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/assets_c/2026/11/bell-and-ross-br-05-moonphase-steel-watch-3-thumb-960xauto-194277.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/assets_c/2026/05/stellarscope-star-finder-11-thumb-468xauto-191007.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/assets_c/2026/11/bf-email-2026-Article-thumb-468xauto-194159.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/vig-gray.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/app-store.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/google-play.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/Layer_14.png?v=1775237898",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/footer-uncrate-logo.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://sdks.shopifycdn.com/js-buy-sdk/v2/latest/index.umd.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/js/min.js?v=339",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/includes/cookieconsent-config.js?v=211",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://track.getgobot.com/gobot/js/pixel.js?key=-OUk15wZQaMxwS1mMa4I",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://s.skimresources.com/js/54000X1299460.skimlinks.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://uncrate.com/img/search-w.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/img/supply-crate-w.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/css/fonts/knockout-49.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://acsbapp.com/apps/app/dist/js/app.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://uncrate.myshopify.com/api/2025-04/graphql.json",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://uncrate.com/includes/cookieconsent-config.js?v=211",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/orestbida/cookieconsent@3.0.1/dist/cookieconsent.umd.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/uncrate-cdyPMUKRkc/uncrate.com/prebid-load.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/uncrate-cdyPMUKRkc/uncrate.com/prebid-wrapper.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://raven-edge.aditude.io/raven/uncrate-main-u8ZtH/library.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://edge.aditude.io/prebid/9.30.0.js?fork=1&v=d031f38e83eaefcc2d2de6f65307f010&modules=WyIzM2Fjcm9zc0lkU3lzdGVtIiwiYWRpdHVkZSIsImFsbG93QWN0aXZpdGllcyIsImNvbmNlcnRBbmFseXRpY3NBZGFwdGVyIiwiY29uY2VydEJpZEFkYXB0ZXIiLCJjb25uZWN0SWRTeXN0ZW0iLCJjb25zZW50TWFuYWdlbWVudCIsImNvbnNlbnRNYW5hZ2VtZW50R3BwIiwiY29uc2VudE1hbmFnZW1lbnRVc3AiLCJjcml0ZW9CaWRBZGFwdGVyIiwiY3JpdGVvSWRTeXN0ZW0iLCJldWlkSWRTeXN0ZW0iLCJmYWJyaWNrSWRTeXN0ZW0iLCJnZHByRW5mb3JjZW1lbnQiLCJncHRQcmVBdWN0aW9uIiwiZ3VtZ3VtQmlkQWRhcHRlciIsImlkNUlkU3lzdGVtIiwia2FyZ29CaWRBZGFwdGVyIiwibG90YW1lUGFub3JhbWFJZFN5c3RlbSIsIm1lZGlhbmV0QmlkQWRhcHRlciIsInB1YlByb3ZpZGVkSWRTeXN0ZW0iLCJwdWJtYXRpY0JpZEFkYXB0ZXIiLCJydWJpY29uQmlkQWRhcHRlciIsInNjaGFpbiIsInNlZWR0YWdCaWRBZGFwdGVyIiwic2hhcmVkSWRTeXN0ZW0iLCJ0cmlwbGVsaWZ0QmlkQWRhcHRlciIsInR0ZEJpZEFkYXB0ZXIiLCJ1aWQySWRTeXN0ZW0iLCJ1bmlmaWVkSWRTeXN0ZW0iLCJ5YWhvb0Fkc0JpZEFkYXB0ZXIiLCJ5aWVsZG1vQmlkQWRhcHRlciJd",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://geo.aditude.io/default",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-7FX0708L71&gtm=45je6bh1v9134529239za208zd9134529239xf1&_p=1795687949303&_gaz=1&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGAC&cid=845676316.1795687950&frm=0&ir=1&pscdl=noapi&rcb=10&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&sid=1795687949&sct=1&seg=0&dl=https%3A%2F%2Funcrate.com%2F&dt=Uncrate&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1358",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-7FX0708L71&cid=845676316.1795687950&gtm=45je6bh1v9134529239za208zd9134529239xf1&rcb=10&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtag/js?id=AW-823227480&cx=c&gtm=4e6bh1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.google.co.ma/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-7FX0708L71&cid=845676316.1795687950&gtm=45je6bh1v9134529239za208zd9134529239xf1&rcb=10&aip=1&dma=0&gcd=13l3l3l3l1l1&npa=0&frm=0&tag_exp=115938466~115938469~120213116~120385423~120469145~120469153~121246026~121246034&z=1238775656",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://track.getgobot.com/gobot/api/auth",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://sb.scorecardresearch.com/cs/29954480/beacon.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://secure.quantserve.com/quant.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://t.skimresources.com/api/v2/robots.txt?__skimjs_preflight__please_ignore__=true&rnd=0.25134840921712975",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://p.skimresources.com/px.gif?ch=1&rn=10.713361234797414",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://p.skimresources.com/px.gif?ch=2&rn=10.713361234797414",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://r.skimresources.com/api/",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://uncrate.com/includes/c.php?cids=5836,5781,5824,5834,5832,5793,5760,5835,5800,5246,5731,5809,5831",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://raven-static.aditude.io/prod/1.25.2-sydwjj/raven.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://cdn.acsbapp.com/config/uncrate.com/config.json",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://sb.scorecardresearch.com/internal-cs/default/beacon.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/823227480/?random=1795687950062&cv=11&fst=1795687950062&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v895773600za208zb9134529239zd9134529239xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385423~120469145~120469153~121246026~121246034~123785234~124411064&u_w=1280&u_h=720&url=https%3A%2F%2Funcrate.com%2F&rcb=6&frm=0&tiba=Uncrate&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1630353404.1795687950&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=4",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google.com/rmkt/collect/823227480/?random=1795687950062&cv=11&fst=1795687950062&fmt=8&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v895773600za208zb9134529239zd9134529239xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385423~120469145~120469153~121246026~121246034~123785234~124411064&u_w=1280&u_h=720&url=https%3A%2F%2Funcrate.com%2F&rcb=6&frm=0&tiba=Uncrate&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1630353404.1795687950&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=68&gcp=5",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.google.com/ccm/collect?rcb=6&frm=0&apvc=1&auid=1630353404.1795687950&dt=Uncrate&tid=AW-823227480&en=page_view&dl=https%3A%2F%2Funcrate.com%2F&scrsrc=www.googletagmanager.com&rnd=672219954.1795687950&navt=n&npa=0&gtm=45be6bh1v895773600za208zb9134529239zd9134529239xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385423~120469145~120469153~121246026~121246034~123785234~124411064&tft=1795687950088&tfd=1643&tids=AW-823227480&fmt=8",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://ad.doubleclick.net/ccm/s/collect?auid=1630353404.1795687950&gtm=45be6bh1v895773600za208zb9134529239zd9134529239xecxf1&fmt=8",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/i/23282033024?ers=3",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://t.skimresources.com/api/v2/link",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://t.skimresources.com/api/v2/page",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://geo.aditude.io/raven",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/schain-config-component.cc71d0b8c63492ba.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/creative-timed-refresh-component.7975e669c56eea64.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/htl-injector-component.136946a9cf92bb08.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/throttle-refresh-component.6a2a52e603b5d6e2.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/BSS-HOGN-BND-1.jpg?v=1784061580",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/naval-watch-co-frxc012-4.jpg?v=1762446789",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/verve-juicer-19.png?v=1792741636",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/hardgraft-key-sandwich-4.jpg?v=1762441103",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/ais-chronopen-lead-51.jpg?v=1762442295",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/USC0373TN38_01front.webp?v=1792518517",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/barbour-bag1.jpg?v=1788368245",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/hoto-hand-tool-set.png?v=1786654934",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/tan_airpod_open.png?v=1787060264",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/weekender1.jpg?v=1787774590",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/ub029okso_1_442ac287-8748-460d-9dc8-d675ab3289ac.jpg?v=1783708462",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/tinkering-labs-electric-motor-catalyst-21.jpg?v=1762441703",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/001-4373412184129-black-folded-front-1920.png?v=1794595349",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/travel-decanter-500-matte-black-368.webp?v=1783710040",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/BSS-BPRK-SPINE.jpg?v=1738090581",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/schmidt-brothers-kitchen-cutlery-zebra-wood-6-piece-bbq-knife-set-1200417358.jpg?v=1783706861",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/atech-airtag-7-tool-multitool-7_6eb3faec-be54-41d8-8be1-3fd2793925b2.jpg?v=1786647285",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/fragrance_karma_2000x2219_b59cf0a4-c062-489a-86db-bacbee23221f.png?v=1792653506",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/iron-and-glory-game-night-1.jpg?v=1762444857",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/Plain_-_Ice_Cube_Ice_Cream_Cup_-_25368_-_1050867_v2_dcde3cc2-b1b3-4c82-9366-4f6e209d51b8.jpg?v=1783711413",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/Traveler-10_7edb12ee-bbeb-4255-8da8-40a8c9de1bc5.jpg?v=1792693807",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/craighill-desk-knife-1.jpg?v=1785944580",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/transparent-mini-speaker-black-8.jpg?v=1762440600",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/barbour-harray-bere-49c49.png?v=1789057258",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/tartan-scarf1.jpg?v=1792512786",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/camp-snap-pro-1.jpg?v=1790101344",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/ranger-station-mammoth-candle-1.jpg?v=1762444642",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/lego-locking-notebook-3.jpg?v=1762445445",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/MainListing-Floating-Black.png?v=1762444411",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/5e58dea569da1c6663948ce8034973ea2ecf239e082577163f2c3f87d10dda0d.png?v=1786378687",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/deo_citrusandalwood_2000x2219_83abb976-2f4f-4592-b835-ba2bdacfdf73.jpg?v=1792628509",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0248/6216/files/stan-lee-signed-comic-print-star-wars-3.jpg?v=1762446773",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://sb.scorecardresearch.com/b?c1=2&c2=29954480&cs_it=b1&cv=4.14.0%2B2608070551&ns__t=1795687950281&ns_c=UTF-8&cs_cfg=1101110&c7=https%3A%2F%2Funcrate.com%2F&c8=Uncrate&c9=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://connect.facebook.net/signals/config/636197881811409?v=2.9.441&r=stable&domain=uncrate.com&hme=abf59d235177e3601acac6035d7c2a28fadbda4b0c64009bc203ceed9fa8bb90&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C284%2C283%2C282%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C335%2C336%2C337%2C334%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C351%2C353%2C374%2C257%2C239%2C70%2C240%2C238%2C377%2C368%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://raven-edge.aditude.io/api/v1/ravenconfig?ppid=uncrate-main-u8ZtH&geo=MA",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://rules.quantcount.com/rules-p-92CBSYgectFl6.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pixel.quantserve.com/cs?a=p-92CBSYgectFl6&gdpr=0&sf2=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google.com/pagead/1p-user-list/823227480/?random=1795687950062&cv=11&fst=1795687200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v895773600za208zb9134529239zd9134529239xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385423~120469145~120469153~121246026~121246034~123785234~124411064&u_w=1280&u_h=720&url=https%3A%2F%2Funcrate.com%2F&rcb=6&frm=0&tiba=Uncrate&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1630353404.1795687950&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS0wEAogo4dV8kaLP7n9jCZloFf2cTDOOVN9XK9UkG7r3B9W1E6zrsIr2SxEJ-5k5be7sn_ApLXW9SHKAt8iW4aAr64CcdTxo5A_m_2-G5cvLWfPLMZau3Z_mAwBPZbClRu6HgDtr8NXfstF2YiVGvMKxMtMtEDa7WlDBeiymgEzaF7PDPdeAEO4W2QYJdtrxKZ77DSXSWjqN45OGwAdJxLbmzfVtKbu1BUIupwFPL92rxO9_q4S9y41SWiAkZ2sIih39LoT_L2i7_kSSCv2yePrXzZaoX&random=2363366799&rmt_tld=0&ipr=y",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.google.co.ma/pagead/1p-user-list/823227480/?random=1795687950062&cv=11&fst=1795687200000&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6bh1v895773600za208zb9134529239zd9134529239xecxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938468~117776796~120213116~120385423~120469145~120469153~121246026~121246034~123785234~124411064&u_w=1280&u_h=720&url=https%3A%2F%2Funcrate.com%2F&rcb=6&frm=0&tiba=Uncrate&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1630353404.1795687950&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uamb=0&uam=&uap=Linux&uapv=&uaw=0&data=event%3Dgtag.config&ept=9&rfmt=3&fmt=3&is_vtc=1&cid=CAQS0wEAogo4dV8kaLP7n9jCZloFf2cTDOOVN9XK9UkG7r3B9W1E6zrsIr2SxEJ-5k5be7sn_ApLXW9SHKAt8iW4aAr64CcdTxo5A_m_2-G5cvLWfPLMZau3Z_mAwBPZbClRu6HgDtr8NXfstF2YiVGvMKxMtMtEDa7WlDBeiymgEzaF7PDPdeAEO4W2QYJdtrxKZ77DSXSWjqN45OGwAdJxLbmzfVtKbu1BUIupwFPL92rxO9_q4S9y41SWiAkZ2sIih39LoT_L2i7_kSSCv2yePrXzZaoX&random=2363366799&rmt_tld=1&ipr=y",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/activity-refresh-component.3c50519f8b0b311a.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/first-party-data-component.d7bac9663e0c5ad9.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/refresh-all-ads-component.dcccf8c7be189070.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://dn0qt3r0xannq.cloudfront.net/components/taboola-auto-tagId-component.3da00d6d8c49b6cb.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://lexicon.33across.com/v1/envelope?pid=0015a00002qqhgFAAQ&gdpr=0&src=pbjs&ver=9.30.0&coppa=0",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://ups.analytics.yahoo.com/ups/58908/fed?v=1&1p=0&gdpr=0&gdpr_consent=&us_privacy=&url=https://uncrate.com/&pixelId=58908",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://gum.criteo.com/sid/json?origin=prebid&topUrl=https%3A%2F%2Funcrate.com%2F&domain=uncrate.com&cw=1&lsw=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://id5-sync.com/api/config/prebid",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://cdn.id5-sync.com/api/1.0/id5PrebidModule.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://id.crwdcntrl.net/id?c=18166",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://match.adsrvr.org/track/rid?ttd_pid=p7wdvzj&fmt=json",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://sb.scorecardresearch.com/b2?c1=2&c2=29954480&cs_it=b1&cv=4.14.0%2B2608070551&ns__t=1795687950281&ns_c=UTF-8&cs_cfg=1101110&c7=https%3A%2F%2Funcrate.com%2F&c8=Uncrate&c9=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202611100101/gpt",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pixel.quantserve.com/cs?a=p-92CBSYgectFl6&gdpr=0&sf2=1&__qcmcs=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXMG-v3Cym8i5azB7Gtoh_Fz4BInOWiKvNRYYjyJvQyk2yXE-rBWXdCnrth2cPp9bg2JWpZZk6razIrkkNewkRoiUL1Gih90YkW3VfOgBIF7EcwZ2j2Lz7Zhr1MO-err-2bEAWdRw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk1Njg3OTUwLDQ4MTAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzddXSwiaHR0cHM6Ly91bmNyYXRlLmNvbS8iLG51bGwsW1s4LCJOX01UY2pzVWlfdyJdLFs5LCJlbi1VUyJdLFsxOCwiW1tbbnVsbCwxNzE2XV1dIl0sWzM1LCIxNzk1Njg3OTUwIl0sWzE5LCIyIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&us_privacy=1---&gpp_sid=-1&url=https%3A%2F%2Funcrate.com%2F",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://idsync.rlcdn.com/380609.gif?gdpr=0&partner_uid=rqK-zqj2vpC1peqTqaSjx_n1vJe187_Ar6M5uuSV",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://dsum-sec.casalemedia.com/rum?cm_dsp_id=81&gdpr=0&external_user_id=gQ8GvIdbBuKaCFLhhgkbtdZYBOWaXgeygA4AQEKI",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://image2.pubmatic.com/AdServer/Pug?gdpr=0&vcode=bz0yJnR5cGU9MSZjb2RlPTExMTMmdGw9NDMyMDA=&piggybackCookie=JgtFuyBfReU9DBHmIQ1YsnFcR-I9WkS1Jwp4b_Rp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pixel.rubiconproject.com/tap.php?v=4939&nid=1902&gdpr=0&put=_uWDIPixg37l4td9-eOeKamygXnltIIu_-RgR4hJ",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://cm.g.doubleclick.net/pixel?gdpr=0&google_nid=B765081F39B1F7&google_push=&google_hm=JRXI_517VYUxBl7jRKTugg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://raven-static.aditude.io/prod/1.25.2-sydwjj/prebid-analytics.4badbd4900255778d42c.module.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://raven-edge.aditude.io/api/v1/revenuesourcemaps/neHnWKcqTexY",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pixel.quantserve.com/pixel;r=181969501;rf=0;a=p-92CBSYgectFl6;url=https%3A%2F%2Funcrate.com%2F;ns=0;ce=1;qjs=1;qv=4788e568-20261111192123;ref=;dst=0;et=1795687950511;tzo=0;ogl=;d=uncrate.com;fpan=1;fpa=P1-d1a6dacd-ab2b-478c-9658-47e618c0d425;pbc=;_ses=adef207d-c71a-492f-8bff-c7996d455cb1;_seg=0;_ss=1;_gacid=845676316.1795687950;_gasid=7FX0708L71_1795687949;_gam=a;gdpr=0;us_privacy=1---;mdl=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://analytics.id5-tech.io/v1/config/id5-api-js/1016",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d-code.liadm.com/did-0002.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://idx.liadm.com/idex/did-0002/any?duid=6e1170c80d4f--01m8bnfaep44364x77h9d0xv1z&cd=.uncrate.com&pu=https%3A%2F%2Funcrate.com%2F&gdpr=0&us_privacy=1---&gpp_as=-1&_fbp=fb.1.1795687950683.698456646882006596&resolve=md5&resolve=sha2&resolve=age&resolve=gender&qf=0.1&did=did-0002",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://dsum-sec.casalemedia.com/rum?cm_dsp_id=81&gdpr=0&external_user_id=gQ8GvIdbBuKaCFLhhgkbtdZYBOWaXgeygA4AQEKI&C=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://idsync.rlcdn.com/1000.gif?memo=CMGdFxIzCi8IARCfOBoocnFLLXpxajJ2cEMxcGVxVHFhU2p4X24xdkplMTg3X0FyNk01dXVTVhAAGg0IkIyg2AYSBQjoBxAAQgBKAA",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pippio.com/api/sync?pid=5324&it=1&iv=3225cfa7e89d513af7a30540f5f72141a711af301a5a8ed92598189611896a90791426b5417dce21&_=2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://id5-sync.com/bounce",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://lbs.eu-1-id5-sync.com/lbs/v1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://lb.eu-1-id5-sync.com/lb/v1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXBRMhaBFaQ-LiyvLdNCEMg2vyG1xu9B-vKldPOz2ptnXm_zwE1Zs-beG84fOM1LvbE6Y06Bo97akjmhSHZCvvejHmbY6H8gHU_emgr9UF87r6k-uRB9QF19DW-o7OyyLR4gYDN4A9u47MtfN-7PMLmwTtQTXi8bpQ4szH6EADJoLZuk0QFAqPcHCSK/_/adsEnd./popunder-/ads-sticker2./dig_ad./adifyids.",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/osd.js?fcd=true",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://i.liadm.com/sync-container?duid=6e1170c80d4f--01m8bnfaep44364x77h9d0xv1z&ds=did-0002&euns=1&s=&us_privacy=1---&gdpr=0&gpp_s=&gpp_as=-1&version=v3.20.0&cd=.uncrate.com&pv=1c220ec1-cb63-433c-976a-b3a1c982833a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxXeW_JxOE6O4skH0ciJuyqG9cNv_L57D6n8vGzKmBJmlJwHvvBF7zPBULOzI_IV8HdgrzQDDR7wylJDj6DD4wP6saQeRK6fl3JtlF_Z-JO5em4DUHEStHvfcu45l7k9TLxJPEYWHQ==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxWnS0-jju3Fop84C5OIPT59KyEQFluORwJ1FQxPnbscaXVmhVZBzPKYgBYqO6RSTeeBJTSKmRocV1Ya4Wb5g_p_9ZLKi6Go7RTfdT2OcLJsnsT3342rXsVFvtT5bUz2bXIVAlJ9Iw==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk1Njg3OTUxLDI4MzAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNl0sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMV0sImh0dHBzOi8vdW5jcmF0ZS5jb20vIixudWxsLFtbOCwiTl9NVGNqc1VpX3ciXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsMTcxNl1dXSJdLFszNSwiMTc5NTY4Nzk1MCJdLFsxOSwiMiJdLFsyNCwiIl0sWzI5LCJmYWxzZSJdXV0",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://id5-sync.com/gm/v3",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxUCilGyvjN8rXCa6EzUFGeoWdKD0ggGKCDfchhHfpeMrfKvM7yznDygpv94jyfLyO6PDPZQoZUcr5FyEvUsG1FnDYv1EEWacJqGXPPtZGM5YNMwneyiJ5qKWH8bDa2a9d-U96UBdA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk1Njg3OTUxLDM2MDAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNiwxMF0sbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLG51bGwsMV0sImh0dHBzOi8vdW5jcmF0ZS5jb20vIixudWxsLFtbOCwiTl9NVGNqc1VpX3ciXSxbOSwiZW4tVVMiXSxbMTgsIltbW251bGwsMTcxNl1dXSJdLFszNSwiMTc5NTY4Nzk1MCJdLFsxOSwiMiJdLFsyNCwiIl0sWzI5LCJmYWxzZSJdXV0",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://ams-pageview-public.s3.amazonaws.com/1x1-pixel.png?id=3a68a373327a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxWc3VJphebC5DQX0xaeUcS75Wjzu3U_OVh-UH0JMWmmKHA4b-dwHJeLFY4v43-xPbnNa137z44IDqe-Po-sasdPUgQ1641Y4UxLnlPaT7dn1VbFKKBZtKjdKKYLbKCwvDbCGZD1ZA==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/f/AGSKWxXuNrXAyEY9-gyp0mdT2SXY8orH02ozGtOsrc1KsJW_Ue27geUoaCj03nuZ9g0gaPuJXeP-JY5V7A5M5intCPd41XviZ9UhhNngPvxkRIvAqN8kxRFrR5D8sMD8VR-woBmwhmCnpA==?fccs=W251bGwsbnVsbCxudWxsLG51bGwsbnVsbCxudWxsLFsxNzk1Njg3OTUxLDQ2MjAwMDAwMF0sbnVsbCxudWxsLG51bGwsW251bGwsWzcsNiwxMCw5XSxudWxsLDIsbnVsbCwiZW4iLG51bGwsbnVsbCxudWxsLG51bGwsbnVsbCwxXSwiaHR0cHM6Ly91bmNyYXRlLmNvbS8iLG51bGwsW1s4LCJOX01UY2pzVWlfdyJdLFs5LCJlbi1VUyJdLFsxOCwiW1tbbnVsbCwxNzE2XV1dIl0sWzM1LCIxNzk1Njg3OTUwIl0sWzE5LCIyIl0sWzI0LCIiXSxbMjksImZhbHNlIl1dXQ",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/el/AGSKWxVyiGx2eX2V7S9Kr8OroNhkoKRmxz-ssUChPEGWQAhM6p0xxGcNOqcGr5StD9SgtCR1aliq3s9j3nnAsxrTlGOeR1b5Us29uYGNKlfudqp9K-LNUQ-boNfzwKYYHiDBd_gZB94GhA==",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://rp.liadm.com/j?dtstmp=1795687951809&did=did-0002&se=e30&duid=6e1170c80d4f--01m8bnfaep44364x77h9d0xv1z&tv=v3.20.0&pu=https%3A%2F%2Funcrate.com%2F&ext__fbp=fb.1.1795687950683.698456646882006596&us_privacy=1---&wpn=lc-bundle&wpv=v3.20.0&gdpr=0&gpp_as=-1&cd=.uncrate.com&pv=1c220ec1-cb63-433c-976a-b3a1c982833a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://event-ingestor.judy.pnap.aditude.cloud/v1/",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    }
+  ],
+  "cookies": [
+    {
+      "name": "cw-test-00000000_htlbid-tude_0_100",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:29+00:00"
+    },
+    {
+      "name": "_ga_7FX0708L71",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-31T10:12:29.800277+00:00"
+    },
+    {
+      "name": "_ga",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-31T10:12:29.800952+00:00"
+    },
+    {
+      "name": "_gbtest",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-11-26T10:12:44.815673+00:00"
+    },
+    {
+      "name": "__cf_bm",
+      "domain": ".aditude.io",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2026-11-26T10:42:29.838772+00:00"
+    },
+    {
+      "name": "lv_uncrate",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:29+00:00"
+    },
+    {
+      "name": "_gcl_au",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30+00:00"
+    },
+    {
+      "name": "test_cookie",
+      "domain": ".doubleclick.net",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2026-11-26T10:27:30.159886+00:00"
+    },
+    {
+      "name": "cw-test-20251104_5x5-uid2-status_50_50",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30+00:00"
+    },
+    {
+      "name": "cw-test-00000000_5x5-hem-disabled_50_50",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30+00:00"
+    },
+    {
+      "name": "cw-test-20250807_uid-2-test_100_0_0",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30+00:00"
+    },
+    {
+      "name": "cw-test-20261123_ctr-defer-refresh_75_25",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30+00:00"
+    },
+    {
+      "name": "cw-test-20261123_throttle-refresh-1s_75_25",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30+00:00"
+    },
+    {
+      "name": "UID",
+      "domain": ".scorecardresearch.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-21T10:12:30.338528+00:00"
+    },
+    {
+      "name": "XID",
+      "domain": ".scorecardresearch.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-21T10:12:30.338590+00:00"
+    },
+    {
+      "name": "mc",
+      "domain": ".quantserve.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-26T10:12:30.388376+00:00"
+    },
+    {
+      "name": "cw-test-20261123_lazyload-multiplier-test_25_25_50",
+      "domain": "uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30+00:00"
+    },
+    {
+      "name": "sp",
+      "domain": ".quantserve.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30.445704+00:00"
+    },
+    {
+      "name": "TDID",
+      "domain": ".adsrvr.org",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.548104+00:00"
+    },
+    {
+      "name": "__qca",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-23T10:12:30+00:00"
+    },
+    {
+      "name": "_cc_dc",
+      "domain": ".crwdcntrl.net",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-08-23T10:07:58.600173+00:00"
+    },
+    {
+      "name": "_cc_id",
+      "domain": ".crwdcntrl.net",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-08-23T10:07:58.600258+00:00"
+    },
+    {
+      "name": "_cc_cc",
+      "domain": ".crwdcntrl.net",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-08-23T10:12:30.600271+00:00"
+    },
+    {
+      "name": "_cc_aud",
+      "domain": ".crwdcntrl.net",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-08-23T10:12:30.600282+00:00"
+    },
+    {
+      "name": "_gbsess",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "A3",
+      "domain": ".yahoo.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T16:12:30.638682+00:00"
+    },
+    {
+      "name": "_fbp",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30+00:00"
+    },
+    {
+      "name": "KRTBCOOKIE_153",
+      "domain": ".pubmatic.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30.697382+00:00"
+    },
+    {
+      "name": "PugT",
+      "domain": ".pubmatic.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-26T10:12:30.697459+00:00"
+    },
+    {
+      "name": "uid",
+      "domain": ".criteo.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-21T10:12:29.736329+00:00"
+    },
+    {
+      "name": "cto_bundle",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-21T10:12:29+00:00"
+    },
+    {
+      "name": "cto_bidid",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-21T10:12:29+00:00"
+    },
+    {
+      "name": "CMID",
+      "domain": ".casalemedia.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.945986+00:00"
+    },
+    {
+      "name": "CMPS",
+      "domain": ".casalemedia.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30.781459+00:00"
+    },
+    {
+      "name": "CMPRO",
+      "domain": ".casalemedia.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30.946132+00:00"
+    },
+    {
+      "name": "rlas3",
+      "domain": ".rlcdn.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.955368+00:00"
+    },
+    {
+      "name": "_li_dcdm_c",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "_lc2_fpi",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-31T10:12:30.806566+00:00"
+    },
+    {
+      "name": "_lc2_fpi_js",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "audit_p",
+      "domain": ".rubiconproject.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.838819+00:00"
+    },
+    {
+      "name": "khaos",
+      "domain": ".rubiconproject.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.838924+00:00"
+    },
+    {
+      "name": "khaos_p",
+      "domain": ".rubiconproject.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.839000+00:00"
+    },
+    {
+      "name": "audit",
+      "domain": ".rubiconproject.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:30.839028+00:00"
+    },
+    {
+      "name": "receive-cookie-deprecation",
+      "domain": ".rubiconproject.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:30.839041+00:00"
+    },
+    {
+      "name": "pxrc",
+      "domain": ".rlcdn.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-01-25T10:12:30.955481+00:00"
+    },
+    {
+      "name": "did",
+      "domain": ".pippio.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:31.210404+00:00"
+    },
+    {
+      "name": "didts",
+      "domain": ".pippio.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:31.210597+00:00"
+    },
+    {
+      "name": "nnls",
+      "domain": ".pippio.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-01-25T10:12:31.210635+00:00"
+    },
+    {
+      "name": "pxrc",
+      "domain": ".pippio.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-01-25T10:12:31.210658+00:00"
+    },
+    {
+      "name": "lidid",
+      "domain": ".liadm.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-31T10:12:32.375979+00:00"
+    },
+    {
+      "name": "id5",
+      "domain": ".id5-sync.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:31.383022+00:00"
+    },
+    {
+      "name": "id5_unrecognized",
+      "domain": ".id5-sync.com",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-02-24T10:12:31.383201+00:00"
+    },
+    {
+      "name": "FCCDCF",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-12-21T10:12:31+00:00"
+    },
+    {
+      "name": "FCNEC",
+      "domain": ".uncrate.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:31+00:00"
+    }
+  ]
+}

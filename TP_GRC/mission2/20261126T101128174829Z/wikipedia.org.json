@@ -1,0 +1,340 @@
+{
+  "group": "regular",
+  "domain": "wikipedia.org",
+  "tranco_rank": 38,
+  "measured_utc": "2026-11-26T10:11:43.326212+00:00",
+  "website": "https://en.wikipedia.org/",
+  "final_url": "https://en.wikipedia.org/wiki/Main_Page",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 40,
+  "first_party_requests": 21,
+  "third_party_requests": 19,
+  "distinct_third_party_domains": 1,
+  "tracker_matches": 0,
+  "cookies_sampled_utc": "2026-11-26T10:11:48.697944+00:00",
+  "total_cookies": 10,
+  "first_party_cookies": 6,
+  "third_party_cookies": 4,
+  "session_cookies": 2,
+  "persistent_cookies": 8,
+  "median_remaining_lifetime_seconds": 2729095.83,
+  "max_remaining_lifetime_seconds": 31507662.44,
+  "third_party_domains": [
+    "wikimedia.org"
+  ],
+  "requests": [
+    {
+      "url": "https://en.wikipedia.org/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Main_Page",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=ext.readingLists.bookmark.icons%2Cstyles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cmediawiki.skins.legacy%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&only=styles&skin=vector-2022",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=startup&only=scripts&raw=1&skin=vector-2022",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=site.styles&only=styles&skin=vector-2022",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/static/images/icons/enwiki-25.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-wordmark-en-25.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-tagline-en-25.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?modules=skins.vector.icons&image=menu&format=original&lang=en&skin=vector-2022&version=1dgu9",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?modules=ext.readingLists.bookmark.icons&image=bookmarkOutline&format=original&lang=en&skin=vector-2022&version=1i05e",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?modules=skins.vector.icons&image=verticalEllipsis&format=original&lang=en&skin=vector-2022&version=1dgu9",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?modules=skins.vector.icons&image=language&variant=progressive&format=original&lang=en&skin=vector-2022&version=1dgu9",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Tabancale_language_map.png/250px-Tabancale_language_map.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Carved_Roasted_Turkey.jpg/250px-Carved_Roasted_Turkey.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Crystal_radio_advertisement.png/250px-Crystal_radio_advertisement.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/BepiColombo_stack_cropped.jpg/250px-BepiColombo_stack_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/250px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/SulWitaCollage.jpg/960px-SulWitaCollage.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/4a/Commons-logo.svg/40px-Commons-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/MediaWiki-2020-icon.svg/40px-MediaWiki-2020-icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Wikimedia_Community_Logo.svg/40px-Wikimedia_Community_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Wikibooks-logo.svg/40px-Wikibooks-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Wikidata-logo.svg/60px-Wikidata-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Wikifunctions-logo.svg/40px-Wikifunctions-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Wikiquote-logo.svg/40px-Wikiquote-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Wikisource-logo.svg/40px-Wikisource-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Wikispecies-logo.svg/40px-Wikispecies-logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Wikiversity_logo_2017.svg/60px-Wikiversity_logo_2017.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Wikivoyage-Logo-v3-icon.svg/40px-Wikivoyage-Logo-v3-icon.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wiktionary-logo-en-v2.svg/40px-Wiktionary-logo-en-v2.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=ext.gadget.ReferenceTooltips%2Cswitcher&skin=vector-2022&version=qgfi2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=ext.visualEditor.core.utils.parsing%7Cext.visualEditor.desktopArticleTarget.init%7Cext.visualEditor.progressBarWidget%2CsupportCheck%2CtargetLoader%2CtempWikitextEditorWidget%2Ctrack%2Cve&skin=vector-2022&version=12tsk",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=ext.centralNotice.bannerHistoryLogger%2CchoiceData%2Cdisplay%2CgeoIP%2CimpressionDiet%2CkvStore%2ClargeBannerLimit%2ClegacySupport%2CstartUp%7Cext.centralauth.centralautologin%7Cext.checkUser.clientHints%7Cext.cx.eventlogging.campaigns%7Cext.echo.centralauth%7Cext.eventLogging%2CnavigationTiming%2Cpopups%2CreaderExperiments%2FpreferredSources%2CtestKitchen%2CwikimediaEvents%7Cext.eventLogging.metricsPlatform%7Cext.readingLists.bookmark.anonymous%7Cext.uls.interface%2Cpreferences%2Cwebfonts%7Cext.urlShortener.toolbar%7Cext.wikimediaCustomizations.donor%2CdonorAccountCreation%7Cext.wikimediaEvents.testKitchen%7Cjquery%2Coojs%2Csite%7Cjquery.client%2CtextSelection%7Cmediawiki.String%2CTitle%2Capi%2Cbase%2Ccldr%2Ccookie%2Cexperiments%2CjqueryMsg%2Clanguage%2Crouter%2Cstorage%2Cuser%2Cutil%2CvisibleTimeout%7Cmediawiki.editfont.styles%7Cmediawiki.libs.pluralruleparser%7Cmediawiki.page.ready%7Cmediawiki.page.watch.ajax%7Cmmv.bootstrap%7Cskins.vector.clientPreferences%2Cjs%7Cskins.vector.icons.js%7Cwikibase.client.vector-2022%7Cwikibase.databox.fromWikidata&skin=vector-2022&version=1vzh1",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=ext.centralauth.ForeignApi%7Cext.cite.referencePreviews%7Cext.math.popup%7Cext.popups.main%7Cmediawiki.ForeignApi%7Cmediawiki.ForeignApi.core&skin=vector-2022&version=hgu8b",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=mw.config.values.wbCurrentSiteDetails%2CwbRepo%7Coojs-ui.styles.icons-editing-core&skin=vector-2022&version=1p9rd",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=mediawiki.pulsatingdot&skin=vector-2022&version=32vyo",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&type=script&usesul3=1",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/ins-502b/v2/events?hasty=true",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://auth.wikimedia.org/metawiki/wiki/Special:CentralAutoLogin/checkLoggedIn?useformat=desktop&wikiid=enwiki&usesul3=1&type=script",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://en.wikipedia.org/w/load.php?lang=en&modules=ext.uls.rewrite.entrypoints&skin=vector-2022&version=hxbks",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    }
+  ],
+  "cookies": [
+    {
+      "name": "WMF-Last-Access",
+      "domain": "en.wikipedia.org",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-28T00:16:44.529916+00:00"
+    },
+    {
+      "name": "WMF-Last-Access-Global",
+      "domain": ".wikipedia.org",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-12-28T00:16:44.530103+00:00"
+    },
+    {
+      "name": "GeoIP",
+      "domain": ".wikipedia.org",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "NetworkProbeLimit",
+      "domain": "en.wikipedia.org",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2026-11-26T11:11:43.530165+00:00"
+    },
+    {
+      "name": "WMF-Uniq",
+      "domain": ".wikipedia.org",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T00:21:33.577115+00:00"
+    },
+    {
+      "name": "NetworkProbeLimit",
+      "domain": "thumb.wikimedia.org",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2026-11-26T11:11:44.185897+00:00"
+    },
+    {
+      "name": "WMF-Uniq",
+      "domain": ".thumb.wikimedia.org",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T02:19:31.136817+00:00"
+    },
+    {
+      "name": "enwikimwuser-sessionId",
+      "domain": "en.wikipedia.org",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "NetworkProbeLimit",
+      "domain": "auth.wikimedia.org",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2026-11-26T11:11:44.297523+00:00"
+    },
+    {
+      "name": "WMF-Uniq",
+      "domain": ".auth.wikimedia.org",
+      "party": "third-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T00:07:32.297571+00:00"
+    }
+  ]
+}

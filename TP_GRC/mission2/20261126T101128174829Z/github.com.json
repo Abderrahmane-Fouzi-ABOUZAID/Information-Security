@@ -1,0 +1,685 @@
+{
+  "group": "regular",
+  "domain": "github.com",
+  "tranco_rank": 33,
+  "measured_utc": "2026-11-26T10:11:48.733147+00:00",
+  "website": "https://github.com/",
+  "final_url": "https://github.com/",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 102,
+  "first_party_requests": 6,
+  "third_party_requests": 96,
+  "distinct_third_party_domains": 2,
+  "tracker_matches": 0,
+  "cookies_sampled_utc": "2026-11-26T10:11:58.835354+00:00",
+  "total_cookies": 6,
+  "first_party_cookies": 6,
+  "third_party_cookies": 0,
+  "session_cookies": 4,
+  "persistent_cookies": 2,
+  "median_remaining_lifetime_seconds": 31535997.24,
+  "max_remaining_lifetime_seconds": 31535997.24,
+  "third_party_domains": [
+    "ctfassets.net",
+    "githubassets.com"
+  ],
+  "requests": [
+    {
+      "url": "https://github.com/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-fa5e2e82e6e0ecc0.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-compiler-runtime-4610bd6d3de9c049.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/scheduler-58b860b049ca307c.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-dom-c7f52540bb6b77ed.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-dom-client-35b308126995de85.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-is-e0b593954b4706d8.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-jsx-runtime-4915cb0f5b3aff04.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/global-banner-disable-17edffd39c24e434.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/MonaSansVF-wdth-wght-opsz-7a868ff47c93bd97.woff2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/light-3ee16b3ea60adc77.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/light_high_contrast-bb77a780db30c175.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/dark-534def0b30583f22.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/dark_high_contrast-0f67518b61ff9e26.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-primitives-7b6f781f48ff31c6.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-8b6d8039ccdd4132.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/global-af40a4a5125988a5.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/github-f73c7caa132ed70b.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-ad382621f67ac457.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/home-ea53a192c3d722b2.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/high-contrast-cookie-377d02d81834cc55.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/wp-runtime-d2a9f1b1c9498e6a.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-runtime-a5edfed9953cbea3.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-core-1e4c74ac548af45e.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/76260-e8a0d11cb154fc39.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/core-09eccbcca50023d3.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/app-runtime.8478ce7679624a15.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-css.33f01c6eb0044c40.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/react-core.c0d5671257907fd8.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/marketing-essentials-49ab07b2e6dc3466.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-bf91bfad957f3d3e.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/28372-ced5eefd187fcff3.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/34719-486d26d3e006d000.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/35284-64feee2bc0f77b02.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/34948-b517df393fb503f9.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/69023-c4e28c624ed92b26.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/85486-d96ed6712d32b484.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/4926-aa172cb923bc2488.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/42918-f842a4a211eb939a.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/94597-3779ad66e701274a.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/50965-cac765f79bf0b743.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/40320-810c6fb21202a237.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/27896-cdce595e0ac92722.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/59839-91e62b8d437754c5.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/21205-b0fedd7038570b12.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/37805-e180224150db3d9c.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/64244-366f876e9bb3045d.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/62273-fc3873504a71e975.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/landing-pages-003136ad271e9b09.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/primer-react-brand-css.99dddccb73417aaf.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/landing-pages.b5e2fee5dc185255.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/82797-7b35a0cf82b16961.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-react-partial-keyboard-shortcuts-dialog-11a7b69c0b27e48e.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/38963.c9a5ba0fe707efbf.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-react-partial-marketing-global-banner-ee65df276d568efa.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/37220.cc91f8b96e2d13fa.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-react-partial-app-install-banner-partial-cded9f5f07d2b87d.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/34019.ca59ad48d1b67b01.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-react-partial-marketing-header-bee5e5c97391a83c.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/7207.0f2c4625c5bafc8f.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/platform-025c223913033b6d.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/platform-dark-5652b3fee35ced8b.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/copilot-200a1ebea10c78ed.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/copilot-dark-16171b0d3080e70f.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/changelog-f3cfe2d3a6b4818b.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/changelog-dark-8aa733db00350e61.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/universe-9af583553ea01049.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-9ccb55275227c79b036824fc/b44aaf40a80735ae613a6db469af23c1/ducky-shadows.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/ducky-c9ab74b64c4d1e8d.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-react-partial-marketing-footer-fb713b84720d096e.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/7309.decbce1bd138c806.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/hero-light-402fcc3b21efb4cd.mp4",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://videos.ctfassets.net/8aevphvgewt8/2JnqcWo7XnsQEtzWTW5lGu/3c0f537b6d0be0a46609467369fc7b66/copilot-fusion-light-av1-crf60.mp4",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/tile-gradient-1-67516fb57f624345.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/tile-gradient-2-bd0a28f700770812.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-54f60880b50fc4f3dd58664c/93f6ece677753bd92783c83be822c11a/customerStories-logo-1.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-ee80fe7e404e91c8cc36a694/305e5172e2be7c8f4fe892749b6ef1f7/customerStories-logo-2.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://images.ctfassets.net/8aevphvgewt8/home2026-83dad3db95e672cf42b0b8a7/257d4c955412f570cd0887fb6416807d/customerStories-logo-3.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/MonaSansMonoVF-wght-da74d51ce1316829.woff2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/tile-gradient-2-032af4e10b4f5dad.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/tile-gradient-1-655dba6cdcef3c96.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/features-platform-1-light-d1af443446caafe7.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/features-platform-2-light-deba569ff3c98363.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/60553-40d36cf397817320.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-89801-8c2372df80d82929.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-36493-97fd97d907e6d17b.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-element-cookie-consent-link-4fba54f699152945.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-element-ghcc-consent-804ab32e90f6b61b.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-element-fullstory-capture-450394f6edd814cf.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-element-select-panel-5596686398b1435b.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-element-toggle-switch-5a2c7bf159590ef8.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-lazy-element-webauthn-get-e7e952e7bfb929d5.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/31961.6e77da9e9796292e.module.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/chunk-31961-6f0806940422f3bc.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.com/manifest.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://collector.github.com/github/collect",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://collector.github.com/github/collect",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/features-ways-1-light-3a999d15192f9ed9.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/features-ways-2-light-bb0bc31df1d658b8.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://github.githubassets.com/assets/mona-smile-ed98645af5c751ba.glb",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://collector.github.com/github/collect",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://collector.github.com/github/collect",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    }
+  ],
+  "cookies": [
+    {
+      "name": "_gh_sess",
+      "domain": "github.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "_octo",
+      "domain": ".github.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:11:56.072638+00:00"
+    },
+    {
+      "name": "logged_in",
+      "domain": ".github.com",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:11:56.072672+00:00"
+    },
+    {
+      "name": "cpu_bucket",
+      "domain": ".github.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "preferred_color_mode",
+      "domain": ".github.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    },
+    {
+      "name": "tz",
+      "domain": ".github.com",
+      "party": "first-party",
+      "type": "session",
+      "expires_utc": null
+    }
+  ]
+}

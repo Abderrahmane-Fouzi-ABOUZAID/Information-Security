@@ -1,0 +1,20 @@
+{
+  "chromium_version": "159.0.8154.6",
+  "headless": true,
+  "locale": "en-US",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "wait_until": "domcontentloaded",
+  "wait_after_ready_ms": 5000,
+  "tranco_list": "947P2",
+  "disconnect_commit": "7a9e2be53189b8273f6929977ec92e0f5ae993b6",
+  "disconnect_categories": [
+    "Advertising",
+    "Analytics",
+    "Social",
+    "FingerprintingInvasive",
+    "FingerprintingGeneral"
+  ]
+}

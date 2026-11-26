@@ -1,0 +1,1172 @@
+{
+  "group": "tranco",
+  "domain": "sciencefocus.com",
+  "tranco_rank": 16617,
+  "measured_utc": "2026-11-26T09:59:49.335667+00:00",
+  "website": "https://www.sciencefocus.com/",
+  "final_url": "https://www.sciencefocus.com/",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 172,
+  "first_party_requests": 39,
+  "third_party_requests": 133,
+  "distinct_third_party_domains": 19,
+  "tracker_matches": 64,
+  "third_party_domains": [
+    "adtrafficquality.google",
+    "bing.com",
+    "clarity.ms",
+    "d2rj6cu2ik1biv.cloudfront.net",
+    "doubleclick.net",
+    "facebook.net",
+    "g792337341.co",
+    "google-analytics.com",
+    "google.co.ma",
+    "google.com",
+    "googlesyndication.com",
+    "googletagmanager.com",
+    "jquery.com",
+    "p7cloud.net",
+    "privacy-mgmt.com",
+    "purpledshub.com",
+    "the-ozone-project.com",
+    "trueanthem.com",
+    "ubembed.com"
+  ],
+  "requests": [
+    {
+      "url": "https://www.sciencefocus.com/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/styles.ba2e00aa5efa2a5b.css",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/d79e5988-1bb4-4f29-a177-2920eb1bd78b/thumbnails/5a71f346-a08c-4b89-9cf8-1cd1807149ee.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/images/logo-header.svg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/fonts/open-sans-400.woff2?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/images/icon-search.svg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/images/icon-menu-triangle.svg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/fonts/icomoon.ttf?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/94a8b2d0-9ec5-4809-b629-d4727ccc6752/thumbnails/f3f3b49d-84dc-4138-892d-07e3e57c73cd.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2023/08/instant-genius-thumbnail.jpg?w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/5361eb4a-9f97-4271-a4f6-e88a6b22d770/thumbnails/61e4ea95-98a2-4528-b9e2-b0d079db90f3.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/4d6764d5-a5f5-40dd-b39c-ae3b29fd3baa/thumbnails/efcb6a6a-506d-4618-9742-a838cc00638f.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/be443094-8cee-4539-816e-567ee68da7dd/thumbnails/1b3a5ea3-e7dc-462a-957e-acada6330a03.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2018/11/GettyImages-464491691_master-f82980e.jpg?w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2026/11/ScienceFocus_Brandsite-Footer-1976x250-1-scaled.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2025/12/facebook.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2025/10/x-platform-2.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2025/10/instagram.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2025/10/pinterest.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2025/10/youtube.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2025/10/rss.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/runtime.6eaf723332b23970.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/images/icon-gallery.svg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/images/logo-footer.svg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/images/logo-ourmedia.svg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/fonts/open-sans-700.woff2?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/fonts/transandia-700.woff2?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/e1a22597-62c5-4856-b2a9-544343f8c23e/thumbnails/a6b04597-ad0b-47e5-8ccf-9d181b29f0a9.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/84288e1b-03de-4b77-b0bd-a2d7d46d3c16/thumbnails/14dafe1b-45bf-4d12-bd0f-64d06765bb6e.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2ee0bbd6-196f-41ee-a693-b67e7d400306/thumbnails/d94f85e3-ce7a-41c0-b150-2b90ca0c866c.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/5ad1e5c4-c4cd-4f28-9c10-8e7f4ed077b2/thumbnails/b2504356-1c32-43f2-b372-8ec8fa1153c3.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/f27311b8-d37f-4c02-a066-fe0e495bb28d/thumbnails/9125ac4f-ebe0-4610-964e-fe44eba93445.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/008d1914-d970-4887-b7d8-6a2bfbcbafd3/thumbnails/c2bffffa-a218-4e7d-9574-5a82277308f8.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2023/08/instant-genius-thumbnail.jpg?w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/4d4df03f-bfc0-4d14-88b3-91180ca2ba40/thumbnails/f3ac595d-55f8-4efc-8c77-c13719d6954e.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=600&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/fb03884e-de4d-4aad-9bf6-2f9b660e88af/thumbnails/ea2e40fc-cdbb-451c-a1ec-acf3315abf96.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=600&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/48bac27a-f7c1-4452-8aee-1d7090e8ea15/thumbnails/a8f9e2dc-5cbc-4984-82e5-4cbb92acc5e0.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=600&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/7755e202-4c27-42ae-bf92-642b19168b5d/thumbnails/63bc84b0-7de3-4f0c-a25a-125298b24b12.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=600&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2cf07690-275d-4f26-8f95-d44221a3c894/thumbnails/d1be26bb-f971-46fe-832c-75d59676df6c.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=600&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/e7fba8b1-7516-4db7-8787-eebf5c63002c/thumbnails/106255e8-97fd-40b2-ab23-30499edfb92d.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=600&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/polyfills.11b6e68fc4d48357.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/main.11dfe4fa53342d3f.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/unified/wrapperMessagingWithoutDetection.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://static.trueanthem.com/scripts/ta.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://g792337341.co/geolocation?privacy&id=-Ol_iwrLdT4abiqEnYRR&refurl=&winurl=https%3A%2F%2Fwww.sciencefocus.com%2F&navigatorlang=en-US",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-TN65JF9",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/common.c314dc63eb78bb26.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/9674.77e6d95d5d4b649f.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://code.jquery.com/jquery-3.6.0.slim.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/9131.781ef980885d6fe4.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/3527.b6e62f332e53f6ec.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/3112.7060f9ea781d454d.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/1099.f64b7577e0ffda6b.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/2922.c9d808ae11053d2b.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/4678.5bf87c467c293d63.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/822.9b0d6618e46df02e.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/4386.c405323d6a392793.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/9207.47ce71424b5c9934.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/6411.1257be9930795d73.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/tag/js/gpt.js?network-code=22879518088",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/public/dynamic/193c804a-a673-47bd-b09b-11baf4822a17/6ab86ca8-b028-4715-93c8-27c92ae62f2a/05b75d16-8c3f-4723-bcaa-228bc338f930/default/storefront/assets/fonts/transandia-400.woff2?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/8399.71a20fb0b08bd65a.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/5799.3741041dcd468f5e.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2026/09/Brandsite-Mid-Page.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/adeaad72-473c-4633-adfa-4d85e2582ab8/thumbnails/235281e6-db9b-4e1d-abf2-bbd2e2025de9.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/1c3ddfc5-7f31-431b-9887-48e756a7cd27/thumbnails/a2c965ad-32b6-48b8-a318-dcde64803718.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/1f0d0f9a-eced-4df8-8559-e45355ec9bcc/thumbnails/56d0f2b0-392d-4134-a096-860c54053928.png?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/6def86b5-69f6-438a-a827-fd5aed4a7784/thumbnails/401f4d38-25c6-4b3e-a7ec-e1ec3eda0fb6.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/unified/4.41.0/gdpr-tcf.e7290277d588e0de9bb9.bundle.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/wrapper/v2/meta-data?hasCsp=true&accountId=1887&env=prod&metadata=%7B%22gdpr%22%3A%7B%7D%7D&propertyId=30068&scriptVersion=4.41.0&scriptType=unified",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/688ea958-3c7a-4594-ba8c-5872ab930151/thumbnails/e914ab8f-18cc-4ebd-80b3-09fa26d91669.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/1efb72ce-bda8-4f2b-ad17-2568198d7478/thumbnails/aa990dea-35a6-40fb-b7f2-add53f5b3765.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=300&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/wrapper/v2/messages?hasCsp=true&env=prod&body=%7B%22accountId%22%3A1887%2C%22campaignEnv%22%3A%22prod%22%2C%22campaigns%22%3A%7B%22gdpr%22%3A%7B%22consentStatus%22%3A%7B%7D%2C%22targetingParams%22%3A%7B%7D%7D%7D%2C%22clientMMSOrigin%22%3A%22https%3A%2F%2Fcdn.privacy-mgmt.com%22%2C%22hasCSP%22%3Atrue%2C%22includeData%22%3A%7B%22localState%22%3A%7B%22type%22%3A%22string%22%7D%2C%22actions%22%3A%7B%22type%22%3A%22RecordString%22%7D%2C%22cookies%22%3A%7B%22type%22%3A%22RecordString%22%7D%7D%2C%22propertyHref%22%3A%22https%3A%2F%2Fsciencefocus.com%22%2C%22propertyId%22%3A30068%7D&localState=null&metadata=%7B%22gdpr%22%3A%7B%22applies%22%3Afalse%7D%7D&nonKeyedLocalState=null&ch=5128152825300917327943&scriptVersion=4.41.0&scriptType=unified",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://static.trueanthem.com/scripts/ta.c34341.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.clarity.ms/tag/tckx3cs6h9?ref=gtm",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://silo90.p7cloud.net/as1.js?uri=https://www.sciencefocus.com",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://connect.facebook.net/en_US/fbevents.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://74484b1e03f84dedadb47aabc2dadec4.js.ubembed.com/",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.googletagmanager.com/td?id=GTM-TN65JF9&v=3&t=t&pid=1114628609&gtm=45He6bh1v9129157388za200zd9129157388xf1&seq=1&exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&dl=www.sciencefocus.com%2F&tdp=GTM-TN65JF9;129157388;0;0;0&frm=0&rtg=129157388&slo=6&hlo=2&lst=1&bt=0&ct=3&z=0",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pagead/managed/js/gpt/m202611120201/pubads_impl.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://prebid.the-ozone-project.com/hw2/OZONEOM00001/1500000109/current/ozpb.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/wrapper/v2/pv-data?hasCsp=true&env=prod&ch=5128152825300917327943&scriptVersion=4.41.0&scriptType=unified",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/index.html?hasCsp=true&message_id=1535435&consentUUID=null&consent_origin=https%3A%2F%2Fcdn.privacy-mgmt.com%2Fconsent%2Ftcfv2&preload_message=true&version=v1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/Notice.9cce2.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/polyfills.01516.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/Notice.fcfb9.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://silo90.p7cloud.net/p.png?visit=knownbot&arcid=-1&ed=%7B%22v%22%3A721%2C%22p%22%3A%22https%3A%2F%2Fwww.sciencefocus.com%2F%22%2C%22ua%22%3A%22Mozilla%2F5.0%20(X11%3B%20Linux%20x86_64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20HeadlessChrome%2F159.0.8154.6%20Safari%2F537.36%22%7D&cb=1795687191472",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pagead/managed/dict/m202611100101/gpt",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://connect.facebook.net/signals/config/770882284503070?v=2.9.441&r=stable&domain=www.sciencefocus.com&hme=abf59d235177e3601acac6035d7c2a28fadbda4b0c64009bc203ceed9fa8bb90&ex_m=119%2C243%2C172%2C27%2C82%2C83%2C163%2C78%2C77%2C11%2C182%2C102%2C20%2C154%2C142%2C46%2C85%2C90%2C184%2C111%2C150%2C177%2C8%2C4%2C5%2C7%2C6%2C3%2C103%2C116%2C162%2C72%2C186%2C110%2C185%2C212%2C264%2C37%2C84%2C284%2C283%2C282%2C14%2C25%2C28%2C40%2C62%2C118%2C68%2C10%2C73%2C112%2C113%2C114%2C120%2C145%2C38%2C36%2C147%2C148%2C149%2C144%2C143%2C173%2C86%2C176%2C174%2C175%2C57%2C69%2C67%2C138%2C19%2C180%2C52%2C335%2C336%2C337%2C334%2C32%2C17%2C31%2C18%2C33%2C34%2C35%2C55%2C164%2C87%2C127%2C22%2C24%2C51%2C47%2C49%2C48%2C95%2C104%2C108%2C125%2C161%2C165%2C53%2C126%2C29%2C26%2C134%2C79%2C43%2C167%2C166%2C168%2C158%2C156%2C30%2C42%2C66%2C124%2C179%2C80%2C21%2C129%2C93%2C76%2C23%2C97%2C98%2C131%2C96%2C152%2C151%2C155%2C109%2C178%2C181%2C41%2C351%2C353%2C374%2C257%2C239%2C70%2C240%2C238%2C377%2C368%2C59%2C258%2C122%2C146%2C92%2C136%2C61%2C54%2C56%2C128%2C135%2C141%2C140%2C65%2C74%2C169%2C88%2C89%2C130%2C44%2C39%2C60%2C63%2C115%2C183%2C1%2C139%2C16%2C137%2C12%2C2%2C64%2C105%2C15%2C75%2C71%2C133%2C101%2C100%2C188%2C189%2C106%2C107%2C9%2C117%2C187%2C58%2C159%2C99%2C91%2C81%2C132%2C121%2C170%2C50%2C160%2C0%2C94%2C153%2C157%2C171%2C45%2C123%2C13%2C190",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://fundingchoicesmessages.google.com/i/22879518088?ers=3",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.privacy-mgmt.com/consent/tcfv2/vendor-list/categories?siteId=30068",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-RNDWLJVD2Z&gtm=45He6bh1v9129157388za208zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&cid=1537341124.1795687192&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=page_view&_fv=1&_nsi=1&_ss=1&tfd=2432",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-M63EGSJJX8&gtm=45He6bh1v9129157388za208zd9129157388xf1&_p=1795687189940&_gaz=1&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&_eu=AAAAAGA&cid=1537341124.1795687192&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=page_view&_fv=1&_ss=1&tfd=2437",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://stats.g.doubleclick.net/g/collect?v=2&tid=G-M63EGSJJX8&cid=1537341124.1795687192&gtm=45He6bh1v9129157388za208zd9129157388xf1&rcb=1&aip=1&dma=0&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&frm=0&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-TELB6ZBBE3&gtm=45He6bh1v9129157388za208zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&cid=1537341124.1795687192&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=page_view&_fv=1&_ss=1&tfd=2441",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-YBMTPGDC4D&gtm=45He6bh1v9129157388za208zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&cid=1537341124.1795687192&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=page_view&_fv=1&_ss=1&tfd=2444",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-S4TMRJVP29&gtm=45He6bh1v9129157388za208zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&cid=1537341124.1795687192&frm=0&ngs=1&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=page_view&_fv=1&_ss=1&tfd=2448",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google.co.ma/ads/ga-audiences?v=1&t=sr&slf_rd=1&_r=4&tid=G-M63EGSJJX8&cid=1537341124.1795687192&gtm=45He6bh1v9129157388za208zd9129157388xf1&rcb=1&aip=1&dma=0&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&frm=0&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&z=97846138",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://assets.ubembed.com/universalscript/releases/v0.184.0/bundle.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.sciencefocus.com/graphql",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2cf07690-275d-4f26-8f95-d44221a3c894/thumbnails/d1be26bb-f971-46fe-832c-75d59676df6c.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&platform=WEB&w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://scripts.clarity.ms/0.8.79-beta/clarity.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://prebid.the-ozone-project.com/hw2/OZONEOM00001/1500000109/current/adUnits.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://prebid.the-ozone-project.com/hw2/builds/default-plugin.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://prebid.the-ozone-project.com/adops/pbjs/pbjs_om_flr_build2.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://c02.purpledshub.com/uploads/sites/41/2024/01/Naked-Mole-Rat.jpg?w=1200&webp=1",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cm.g.doubleclick.net/partnerpixels?gdpr=0&url=https%3A%2F%2Fwww.sciencefocus.com%2F",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/gampad/ads?pvsid=3522106739344313&correlator=1653922154222439&eid=95408119%2C122882292&output=ldjh&gdfp_req=1&vrg=202611120201&ptt=17&impl=fif&gdpr=0&iu_parts=22879518088%2Csciencefocus.com%2Cindex_out_of_page&enc_prev_ius=%2F0%2F1%2F2&prev_iu_szs=1x1&ifi=1&didk=1110661849&dids=div-gpt-out_of_page&adfs=1915032137&sfv=1-0-45&ists=1&eri=5&sc=1&cookie_enabled=1&abxe=1&dt=1795687192163&adxs=0&adys=0&biw=1280&bih=720&scr_x=0&scr_y=0&btvi=0&ucis=1&oid=2&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=16&bc=31&nvt=1&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE1OS4wLjgxNTQuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE1OS4wLjgxNTQuNiJdLFsiTm90L0EpQnJhbmQiLCI4LjAuMC4wIl0sWyJDaHJvbWl1bSIsIjE1OS4wLjgxNTQuNiJdXSwwXQ..&url=https%3A%2F%2Fwww.sciencefocus.com%2F&vis=1&psz=1280x-1&msz=1280x-1&fws=516&ohw=1280&dlt=1795687189576&idt=1983&prev_scp=at%3Dout_of_page%26page_type%3Dindex%26section%3Dhome%26pageid%3D%2520%26URL%3D%252F%26ad-refresh%3Dfalse%26pos%3Dout_of_page&adks=531442705&frm=20&cpu=4&eoidce=1&pgls=CAo.",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://e0279a7a5bea1a98771c19060c0bb01a.safeframe.googlesyndication.com/safeframe/1-0-45/html/container.html",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://elb.the-ozone-project.com/openx",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://elb.the-ozone-project.com/openrtb2/auction",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://elb.the-ozone-project.com/openrtb2/auction",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://elb.the-ozone-project.com/openx",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://t.clarity.ms/collect",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://ep1.adtrafficquality.google/getconfig/sodar?sv=200&tid=gpt&tv=m202611120201&st=env&sjk=3522106739344313",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://c.clarity.ms/c.gif",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://c.bing.com/c.gif?ctsa=mr&CtsSyncId=D0B9586F43914006BDBA28E64E66598C&RedC=c.clarity.ms&MXFR=01E8DB08D2DF6E7A3C88C315D6DF6033",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://ep2.adtrafficquality.google/sodar/sodar2.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://c.clarity.ms/c.gif?ctsa=mr&CtsSyncId=D0B9586F43914006BDBA28E64E66598C&MUID=3FBEA986CE2D652B0D64B19BCFFB64FB",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/gampad/ads?pvsid=3522106739344313&correlator=4214372899855873&eid=95408119%2C122882292%2C95405283&output=ldjh&gdfp_req=1&vrg=202611120201&ptt=17&impl=fif&gdpr=0&iu_parts=22879518088%2Csciencefocus.com%2Cindex_leaderboard&enc_prev_ius=%2F0%2F1%2F2&prev_iu_szs=320x50%7C970x250%7C728x90&fluid=height&ifi=2&didk=1995080986&dids=div-gpt-leaderboard&adfs=737408264&sfv=1-0-45&eri=5&sc=1&cookie_enabled=1&abxe=1&dt=1795687192780&adxs=155&adys=125&biw=1280&bih=720&scr_x=0&scr_y=0&btvi=0&ucis=2&oid=2&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=16&bc=31&nvt=1&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE1OS4wLjgxNTQuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE1OS4wLjgxNTQuNiJdLFsiTm90L0EpQnJhbmQiLCI4LjAuMC4wIl0sWyJDaHJvbWl1bSIsIjE1OS4wLjgxNTQuNiJdXSwwXQ..&url=https%3A%2F%2Fwww.sciencefocus.com%2F&vis=1&psz=1280x-1&msz=970x-1&fws=516&ohw=1280&psts=AOrYGslXqzWxZnMwa10HhsoG5C0a&dlt=1795687189576&idt=1983&prev_scp=at%3Dleaderboard%26page_type%3Dindex%26section%3Dhome%26pageid%3D%2520%26URL%3D%252F%26ad-refresh%3Dfalse%26pos%3Dleaderboard%26testgroup%3D58&adks=3531555841&frm=20&cpu=4&eoidce=1&pgls=CAo.",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/gampad/ads?pvsid=3522106739344313&correlator=1346287393086670&eid=95408119%2C122882292%2C95405283&output=ldjh&gdfp_req=1&vrg=202611120201&ptt=17&impl=fif&gdpr=0&iu_parts=22879518088%2Csciencefocus.com%2Cindex_leaderboard1&enc_prev_ius=%2F0%2F1%2F2&prev_iu_szs=320x50%7C970x250%7C728x90&fluid=height&ifi=3&didk=2380382637&dids=div-gpt-leaderboard1&adfs=3518861698&sfv=1-0-45&eri=5&sc=1&cookie_enabled=1&abxe=1&dt=1795687192796&adxs=155&adys=2190&biw=1280&bih=720&scr_x=0&scr_y=0&btvi=1&ucis=3&oid=2&u_his=2&u_h=720&u_w=1280&u_ah=720&u_aw=1280&u_cd=24&u_sd=1&dmc=16&bc=31&nvt=1&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE1OS4wLjgxNTQuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE1OS4wLjgxNTQuNiJdLFsiTm90L0EpQnJhbmQiLCI4LjAuMC4wIl0sWyJDaHJvbWl1bSIsIjE1OS4wLjgxNTQuNiJdXSwwXQ..&url=https%3A%2F%2Fwww.sciencefocus.com%2F&vis=1&psz=970x-1&msz=970x-1&fws=516&ohw=970&psts=AOrYGslXqzWxZnMwa10HhsoG5C0a&dlt=1795687189576&idt=1983&prev_scp=at%3Dleaderboard%26page_type%3Dindex%26section%3Dhome%26pageid%3D%2520%26URL%3D%252F%26ad-refresh%3Dfalse%26pos%3Dleaderboard1%26testgroup%3D58&adks=313249295&frm=20&cpu=4&eoidce=1&pgls=CAo.",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://ep2.adtrafficquality.google/sodar/sodar2/257/runner.html",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google.com/recaptcha/api2/aframe",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/bg/Z4x1aK_9z8avgBkDMULgyabWdPVsrxsMGL2jqwC3Qu0.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/sodar?id=sodar2&v=257&li=gpt_m202611120201&jk=3522106739344313&rc=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsuuluGA4FV-HgnYfFAYgCWSrPtJN7ICDetxE9o1OLHFCL904-0oMFvehKsZr1WAZtiBWaMBiZ2YcfcQGtjmlu9x3hHywHYKCkcrERnmRTk0vYe7VnvTP46WdyUPnCygygYw1SqralAf9UrlyJ29Pqsg3X314eIgnJaJS4Dhe87WEpQSFlMs2BYfksVylio_zv7HqSWVsCwFvfD01SmzQ-_Z08BzokmV-rYMnzilw-VJlxutSOUpu-zl6kc6N-jOGTJDWh0dg635WzSO7RfoqjD4IBYI7XH6A8rpLutvVIfFikz7_gePwqtHsdGIKGSVkcvSLaWHb6hUn4igmJQWdRcoz_P9HITTTI8FzyMTQ-OBg6vsmaljZpGK-_6kQUh_0_H6R6yxJ1_f_30vFRqiyBzvnCaGRqZMhDhz0V7aW9g7ikDzALwSoqIAF0z-O6ENw4_i4BhG_BZlMiXwmbPUMQfxIbN6S-RM8w&sai=AMfl-YRHYfHh-fn188MQh54pN1EtVPkaNO_rYArkChWbreK26Uhvl_a7AMvCd8Ue8TY2Xw1vKq54SeMV_CSpgxmDQVi47ylesUVvbmDtTowcW80JKmgF2pFLUN1a6k8ChLQlCurgsi7aS91hEAJAUZwC6qOZfrRGKkyCYG7sg6EdRyZDv29iW1PEugI1PI8Iw4rLaGv5jWk8k1jo0bvTTByJ2AoYcYjfaYwBQ9xV5ummbkHDc8SKZ_fTTWj6YXKo4zDx4F3LXtvB1L3z0tiopRxdKwl5hSY5ynXceX0NPCLBTwblp5UgCwlZyTwKTyRZk6-fK19ORqoF73U14KSOnFVG5y-mnB4rbjcU4qtooGga14ixwS3o67zTxOtyKSPZHtyKn4TOl_pdvOHyKT8&sig=Cg0ArKJSzOMOmGUH5JTnEAE&uach_m=%5BUACH%5D&adurl=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://tpc.googlesyndication.com/pagead/js/r20261118/r20110914/abg_lite.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://tpc.googlesyndication.com/pagead/js/r20261118/r20110914/client/window_focus.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://tpc.googlesyndication.com/simgad/15126251986778103549",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google.com/ads/measurement/l?ebcid=ALh7CaTTF23FlSx05AcjkEbettjLCrNdG-K3EUnH79RjLwXeB9ItWVjVHi3A6mzyy0xBBX7m2WWL9adwhIgackhItrg_de1cvQ",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-M63EGSJJX8&gtm=45He6bh1v9129157388za200zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&_eu=AEIAAGQ&cid=1537341124.1795687192&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=ad_impression&ep.query_id=CIOK6YqwpZgDFa76TwgdEOQdDA&_et=26&tfd=3633",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://ep2.adtrafficquality.google/generate_204?1IZQNA",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsuzEXDAZz7_wVuH3FYuxhKqE8T8XRtezu7Fd_s4z3DV_hWBEL_Fxe8M_tYxOVX3xN-6XgaKIhI93pnLThVkD0x2rCnC_6MaZ-ygWAt0s3G2hkvc2qr_jihVu4Qzbjju8K2TqiF92dXRhRYhsD_ZVEx6iQvbKcfZ88BFrwRZ7KxL5ALbzIsYqOwIbuL2G1-XDR0ZRAeJXUQ-GnJY4DUY0ULItNYLdarkCv6-daS2lOKPlQnXwy3NtThEMwlEs_tND2khaxpmip6_FDUKr90Tjv7m64JhW4jgjqPvASeHXl0zU8fKOYR7QzZP-z5dK80r9E1QAA9QDIrGugwmBypH7u7x22ayhpzU6cPyf_FcCfHzvbV_Udnf5Js0s3qV6akZdRDVBDvewcUEpb5MVgg4kDHwl6gZQun5LEk8cUsE9wQYdGlH9M_ZtfCclpVU3vty0zpPv3Alb3LmKmm6xGc9IFGEdQZmXKy49EE&sai=AMfl-YS2LlmhE_363qmZykb6F3VXB_03lKNudnDZwDQ-nQL_xfBhzizRUisOGQqStq5KnZxbEmo7sxoBasf-hxXiF0arNrXVM0aiSnoWS3uxljMKpBRnCQwWREcKSHFT9q4hSJIkrOBEoB2t61HFm_dnAnm-tS-qKTqfyyMJTNHWBIFy7Qv--h5TcdE45MaLPmCieFcqE4vi7ZWeenti_ah-CoUQil4Fzig-8rnVvKYBD9-qnr-vHuDhBD1t1jMUyTfdtR8azltboIKWukiVgSh9-JGf_QbDq1O9Hw8RgC1DWxRlHtjUKYzlrsy5OwWXw4gLWOVBxCm918bP6O9okCDCTYSeOcP9DzvvKnLYPXdn2dPzGc5zMr4zYN0Ba8SAMhWjXdLTyKuDD5n6Xpeb&sig=Cg0ArKJSzNDgrkW4ZkE5EAE&uach_m=%5BUACH%5D&adurl=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://tpc.googlesyndication.com/simgad/15126251986778103549",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://tpc.googlesyndication.com/pagead/js/r20261118/r20110914/abg_lite.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://tpc.googlesyndication.com/pagead/js/r20261118/r20110914/client/window_focus.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/managed/js/activeview/current/ufs_web_display.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=fle-fetch-start2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=colleague-executed&name=4",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjstQ9K4o5oBq9bHuyQm1D7l_fnaxlq2qol35J2L-70gWV_-1Nq3QQ-G3xczFKOs49q3Jnv6dpjtQPGHFgtq5RTqqYdXb7aTaQx1RJiHGcQwUgRZG6ioVr_WNC8ZaHmu1RmwUlVkoMvypZ96FF1icvsatmgVpzeJvBXZUP4egQXFK7Nt46Je-R3vQobutl3dsYgPBWv5FWARYlctey8CUWAGc82zP3qKQej9inohbSFwTwXkrEbSfoEax5uayGtTe9DY1GZgs3HpPamMBN4lh5s8cWQgRsRUsToCM6Xc5sCKXdWY-UqHNyPvn_To4ZEwmYuJSeR-ofP5vcF9SYn-3PxxFTW990G-XlDedeXkeiCpZW25phv8RD6wKL825XH-GZxRV2MsTBZjLtuY1AYI_-EB7ephpbaqQ8OR6tx3NA1JxMIsqhxh1sZTZlMfTGXygyRIXJwZwXGlIyswqTXAQX3b2EYJXX0LbWimlAw&sai=AMfl-YTHwHAtTKplVM8PtSuNlKJ9mFKu-_BKiPv6P84jBs8YZEx0o3XJ_mUn0ouo3zMcFqUfV8kbDWnK61ezXOsZP5v_oc37_be2mTmRgmwQVbTfE_OPDrV-FHierYflh2Tplo5PLE8aHWFyIfl8dgQl61WoqbQDqjhfmPThb0pRwjO8uAt-ve1kpoQQb_W7yKCpH408YxnhNeTwDAgbTtQkWnTTIqwWbk2_1hiJiLdbFB7KHpJv1NJ0o-JzPwgaOTBRLUQnzcqktG8T2SKPZ0dbpMmudUruvvlj_a0_4N9hKcjcSOCpb0PZmcMVaRz7GHQU4xTGHgYMFg67FQ0xtnf-0ScJVjdkj0j6Q-nxHs1snNOV8oXMCngXixSE_7aKRhZkSss2vHsPB25nXkQd&sig=Cg0ArKJSzNwQROg-yHyhEAE&uach_m=%5BUACH%5D&vt=11&igpp=1&dett=5&adurl=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-M63EGSJJX8&gtm=45He6bh1v9129157388za208zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&_eu=AAAAAGQ&cid=1537341124.1795687192&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=3&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=gam_ad_impression_09&ep.query_id=CIOK6YqwpZgDFa76TwgdEOQdDA&tfd=3791",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://analytics.google.com/g/collect?v=2&tid=G-M63EGSJJX8&gtm=45He6bh1v9129157388za200zd9129157388xf1&_p=1795687189940&gcs=G1--&gcd=13l3l3l3l5l1&npa=0&dma=0&tcfd=10658&_eu=AEIAAGQ&cid=1537341124.1795687192&frm=0&pscdl=noapi&rcb=1&sr=1280x720&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Linux&uapv=&uaw=0&ul=en-us&gaf=2&_s=4&tag_exp=115616985~115938465~115938468~118012008~120385422~120469145~120469153~121049589~121246026~121246034~123785234&sid=1795687191&sct=1&seg=0&dl=https%3A%2F%2Fwww.sciencefocus.com%2F&dt=BBC%20Science%20Focus%20Magazine%20-%20science%2C%20nature%2C%20technology%2C%20Q%26As&en=ad_impression&ep.query_id=CJCF6oqwpZgDFXEHogMd1SoakQ&tfd=3796",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.google.com/ads/measurement/l?ebcid=ALh7CaSYvHiglqyanM3TTRlWOqNl0WzWnZdWqGQb017yqgGMCFbWzA4c_pWr7fcsbPD8QGGsSfbMpTyTAMZJ9KZxru3a_91w4g",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pagead/gen_204?id=av-js&type=reach&proto=CAlgAWgD",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://securepubads.g.doubleclick.net/pcs/view?xai=AKAOjsuHZSfGE8C4LWzGUQQZo186_Nb5ZjHuDYcZtJrKD6AeGySantxJhggWw_TCGbFlb-7IZL7ePqHEqRc-wOzwM-1WAgGz-lxE5wulYXnVGBlsBB5cLT-TUMRwrNXDZbpfG-0VDFuRXOvvC5MhFhd6ZRuoh4zT_88XaW6FxvKO6hiOizhGBwn00UCGCDT19E8BfLVLsTa33zHRPfxkKIrto77-m4MWSaANqvr9ZzFnbPuhMIbqqmCMHDiwaNQb0T8XnQPxhp3gzWlZWAxhbIAkHWfVKSowIsd7DGhO2tHz26VBFUDPJbUWkoEEZnr5vBjH7VCNvPmP0g8OW2jZD8JIYdXbJ6T8uv6SOPnDFiUfV6G_BRaWXIIgyh8F0ZhpZQFjwbB8pWEB-PLNBPqTBpcbw5FaGx4OLe3M7P0K_dCu92jRKkQWXsid2bzEEtcnT5d6gqa3n2KtDoGltGVf778amp-QRUyHbyOZ0I8Y&sai=AMfl-YT_x2t4Rw2hOy_s6l88QDxfFLviIpL2IRNjYsIIdwtBR1aAnDUJ9a2nsfQakycSUhMtuZj3Dza-ruhEGra50g6vWfCSU0BIBnLDh29eTOE-xEdbhpbEhC7j93sAxcK63WdD89LMvAB_3jqwjd8Mk5rFI3XlR-AQT8AdrMMqiSTr4Uz3RhIzzJF5X8J8gXUwGW6VtoJ6xb9lxmaS4aAyobaqKqbtN8NuozFlpT9IRvAh000yXpcx396uQBkOzZfAHSte9sYGPhkCtjLmr-AG-OUwVl5jr7w8ICd00286dgYjhoRrCtgRAPsCIIk-zn93tJBOwR99oRkbhZ1Hw6BIL8Y7q0IpfU_NMPj3a6_kiuY7dwgHC_S25ULn3EaKawbbZiQPzHbAkwk21a4&sig=Cg0ArKJSzHIp0YunCIElEAE&uach_m=%5BUACH%5D&vt=11&igpp=1&dett=3&adurl=",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://elb.the-ozone-project.com/csa",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://t.clarity.ms/collect",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://ep1.adtrafficquality.google/pagead/sodar?id=sodar2&v=257&t=2&li=gpt_m202611120201&jk=3522106739344313&bg=!qqmlqcvNAAbNhJMf7YQ7AEcBdsCQk47KFjasKsj9_0XuGmKF1WG0UiGoMr1JuiKcr854WJAm_hLUvROzWQK5T4WelVC9jZkuo52O2k2qwRxSK4mVVtXGBgIAAACBUgAAAAJoAQd-ADYP0YBhbqyDArCzXEe6sXGDmfwk68Z1pGIoab1lmeMNtzh1ce5U0DKBLm7i95FiCmvpmLDoRtCZAqbYIh1qMMraNNxexh5vhLgh3h3W9BPWlXHIyFIFpaUPylOA5cDgZEqlJ96jfiBll_krTVCdCj1IEYbqk6StfwNXNX4OKzlyo6JSQf49GFwU4az7Ei3Jo-pLS87QWxV_a8FZBfR3pJYmgZzHnrB05G3q4qpII19Fo9yoWSEPlpLy4VjhmdpKIiO4VPYt9C_DhlVORl0XK0r81CKMnuqmLOqZFUNUE1Rp9f1vHWeNzMEnK2nf2Vfo9SAB-X9Z_RKnfUazoq9oIDqkq3GJG1vlzkcZuqXhtioCzAltKO14iyjCjtYTPqlkH2RXZyb7U5dy5L5HQDg6o9W3pVDTiU1fNWPJW2p1foB18sRM7WqvFhS5Kmaw8NqFddLO8_S4SPsGDS8hdb8Gye-cN1n-ndVxOrRXkcPx3uSdwHASjRO9f2vGzQOUehdY385TkOaDRATRDh-nX3BgRnyZYB4qi-FoiPAYINf6QcUJEnEXEHAhzK5cGhwQqpZSBxJ4tJr9Qdp7QCqQgDtfGbsrQeo3Wdh2c5j0RDVQ3S6gUXqG10FVxlB80gPNE-h37PwAs1tP-SspM-gbaarDyVJULQvvSnkLHT7oApCvHbp2o7IlssSNq-1NeetKnZ2mHxlMYjgfE-Zuxfd4wTFiDEYfYLU1jllzT5RFq1Kxh-OfVhRIEWapzWGZxyu3LD9OIqb3afjXeg-AqC9E2mfjX6--MvjVClg_4KbzGakJrmzlP6EF3APKeaABu0z9XYF2N7cchj3zmC9B8BNh8nU7JmtINnBYvyqZ1rJ9kkopWrn2lHCi0jdgcf0nPmog4i_6Gq5T_h-wh6eh8UUfRFUHqHpgel1xqyu0u2rdLFyQi_SKdDRerHgJ1vW8H4GLgpcPVbZyvE3FfhgqPm2K3BQKX2U",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://pagead2.googlesyndication.com/pcs/activeview?xai=AKAOjsuReS2-c5z7vorss4g8-jkL7gQ_ZUnXmPp_FlT4xZ6hwK8gV-5yML6WEAgBX9px3oHcGORABsGUjI7Ni4Xcjm4nfxn7tZaAZ4L77AeUtl5AgUKIBDJGeOLXRk6RlDS-KZ4wrZNF0GYHz2u4fI-0g1rdyn70zV8iwUf8b8B13bpA21VE-RuIoDbG1oFmNBFQ&sig=Cg0ArKJSzMkf7chuy-G-EAE&id=lidar2&mcvt=1000&p=0,155,250,1125&tm=1091&tu=90.8000000002794&mtos=1000,1000,1000,1000,1000&tos=1000,0,0,0,0&v=20261118&bin=7&avms=nio&bs=1280,720&mc=1&vu=1&app=0&itpl=0&adk=3531555841&rs=4&la=1&cr=0&uach=WyJMaW51eCIsIiIsIng4NiIsIiIsIjE1OS4wLjgxNTQuNiIsbnVsbCwwLG51bGwsIjY0IixbWyJIZWFkbGVzc0Nocm9tZSIsIjE1OS4wLjgxNTQuNiJdLFsiTm90L0EpQnJhbmQiLCI4LjAuMC4wIl0sWyJDaHJvbWl1bSIsIjE1OS4wLjgxNTQuNiJdXSwwXQ%3D%3D&vs=4&r=v&co=9161999300&rst=1795687192999&rpt=210&isd=0&lsd=0&met=mue&wmsd=0&pbe=0&fle=0&vae=0&spb=0&sfl=0&ffslot=0&reach=8&io2=0",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    }
+  ],
+  "cookies": [
+    {
+      "name": "consentUUID",
+      "domain": "www.sciencefocus.com",
+      "expires_utc": "2027-11-26T09:59:51.469753+00:00"
+    },
+    {
+      "name": "__cf_bm",
+      "domain": ".js.ubembed.com",
+      "expires_utc": "2026-11-26T10:29:51.473023+00:00"
+    },
+    {
+      "name": "CLID",
+      "domain": "www.clarity.ms",
+      "expires_utc": "2027-11-26T09:59:51.583608+00:00"
+    },
+    {
+      "name": "_ga",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-12-31T09:59:51.834782+00:00"
+    },
+    {
+      "name": "_ga_TELB6ZBBE3",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-12-31T09:59:51.828179+00:00"
+    },
+    {
+      "name": "_ga_S4TMRJVP29",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-12-31T09:59:51.834337+00:00"
+    },
+    {
+      "name": "_fbp",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-02-24T09:59:52+00:00"
+    },
+    {
+      "name": "_clck",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-11-26T09:59:52+00:00"
+    },
+    {
+      "name": "MUID",
+      "domain": ".bing.com",
+      "expires_utc": "2027-12-21T09:59:53.765860+00:00"
+    },
+    {
+      "name": "MR",
+      "domain": ".c.bing.com",
+      "expires_utc": "2026-12-03T09:59:53.765983+00:00"
+    },
+    {
+      "name": "SRM_B",
+      "domain": ".c.bing.com",
+      "expires_utc": "2027-12-21T09:59:53.766006+00:00"
+    },
+    {
+      "name": "SM",
+      "domain": ".c.clarity.ms",
+      "expires_utc": null
+    },
+    {
+      "name": "MUID",
+      "domain": ".clarity.ms",
+      "expires_utc": "2027-12-21T09:59:52.835942+00:00"
+    },
+    {
+      "name": "MR",
+      "domain": ".c.clarity.ms",
+      "expires_utc": "2026-12-03T09:59:52.835966+00:00"
+    },
+    {
+      "name": "ANONCHK",
+      "domain": ".c.clarity.ms",
+      "expires_utc": "2026-11-26T10:09:52.835975+00:00"
+    },
+    {
+      "name": "IDE",
+      "domain": ".doubleclick.net",
+      "expires_utc": "2027-12-31T09:59:53.141510+00:00"
+    },
+    {
+      "name": "_ga_M63EGSJJX8",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-12-31T09:59:53.183330+00:00"
+    },
+    {
+      "name": "_ga_RNDWLJVD2Z",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-12-31T09:59:53.186352+00:00"
+    },
+    {
+      "name": "_ga_YBMTPGDC4D",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2027-12-31T09:59:53.187785+00:00"
+    },
+    {
+      "name": "_clsk",
+      "domain": ".sciencefocus.com",
+      "expires_utc": "2026-11-27T09:59:53+00:00"
+    }
+  ]
+}

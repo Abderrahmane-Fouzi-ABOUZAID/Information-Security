@@ -1,0 +1,654 @@
+{
+  "group": "tranco",
+  "domain": "publicdomainreview.org",
+  "tranco_rank": 38626,
+  "measured_utc": "2026-11-26T10:00:06.997379+00:00",
+  "website": "https://publicdomainreview.org/",
+  "final_url": "https://publicdomainreview.org/",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 103,
+  "first_party_requests": 23,
+  "third_party_requests": 80,
+  "distinct_third_party_domains": 5,
+  "tracker_matches": 0,
+  "third_party_domains": [
+    "b-cdn.net",
+    "cloudflare.com",
+    "fonts.googleapis.com",
+    "foxycart.com",
+    "gstatic.com"
+  ],
+  "requests": [
+    {
+      "url": "https://publicdomainreview.org/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/styles.47b162a82303aca9915b.css",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fonts.googleapis.com/css?family=Open+Sans:300,400,600|Alegreya:400,400i,500,500i,700,700i&display=swap",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/static/pdr-logo_2x-a9aa17abb46a7af84cd791867a6031ec.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/static/pdr-circles-66b0b7b42092975f0d5502ab646d9fa8.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/shadows.jpg?height=360",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/mississippi.jpg?height=360",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/blue-root-2.jpg?height=360",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/comet.jpg?height=360",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/bickering-buildings/athens-churches-thumb.jpg?height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/soldiers-of-misfortune/urs-graf-thumb.jpg?width=600&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/wonderful-weather/flood-thumb.jpg?width=600&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/the-jumping-frenchmen-of-maine/lumberjack-thumb.jpg?width=600&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/philip-sidney-and-the-extreme-disgraces-of-the-parenthesis/sidney-brackets-thumb.jpg?width=600&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/static/subscribe-symbol-3abd2ce0dabf50a62fc1ead37b15ff3a.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/static/postcards-star-6ce68ca33885681818c2303eaaff38f9.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/anti-metric-poster/uc1.c2638546-seq_383-thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/man-a-machine/mia_SlideScan_006065_thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/epistle-of-othea/fmb-cb-0049_046r-thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/walter-crane-cartoons-for-the-cause/crane-cartoon-thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/a-corner-in-wheat/a-corner-in-wheat-thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/marian-wawrzeniecki/marian-wawrzeniecki-00011.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/monument-to-the-vanquished-peasants/vnderweysungderm00drer_0102-edit-thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/zetetic-astronomy/21523_1H-thumb.jpg?width=640&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/warburgs-werewolf-an-anamnesis/petitesmisres00balz_0353-edit.jpg?width=600&height=1200",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-1a.jpg?height=453",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-2.jpg?height=438",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-3.jpg?height=386",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-4.jpg?height=445",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/pdia-grid-banner-2880.jpg?width=2880&height=926",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/pantagruel-strip-1.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/pantagruel-strip-2.webp",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/static/pantagruel-newsletter-360-abc051ce616a298b0896e748ca462c95.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.foxycart.com/checkout.publicdomainreview.org/loader.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/webpack-runtime-234a307711a4b858f7e7.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/app-b66824e1d0a20d6b9968.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/opensans/v44/memvYaGs126MiZpBA-UvWbX2vVnXBbObj2OVTS-muw.woff2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/alegreya/v41/4UaBrEBBsBhlBjvfkSLhx6g.woff2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/alegreya/v41/4UaHrEBBsBhlBjvfkSLk96rp5w.woff2",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/app-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/index/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/d1f00b8c98ed4bdfb95b41e2e66b6da8131ac69a-d121a4b927a2616fbb7b.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/component---src-pages-index-js-c4006b56394301866181.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/sq/d/2849024534.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/shadows.jpg?height=360&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/mississippi.jpg?height=360&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/blue-root-2.jpg?height=360&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/christmas-prints/comet.jpg?height=360&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/bickering-buildings/athens-churches-thumb.jpg?height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/soldiers-of-misfortune/urs-graf-thumb.jpg?width=600&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/wonderful-weather/flood-thumb.jpg?width=600&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/the-jumping-frenchmen-of-maine/lumberjack-thumb.jpg?width=600&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/philip-sidney-and-the-extreme-disgraces-of-the-parenthesis/sidney-brackets-thumb.jpg?width=600&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/anti-metric-poster/uc1.c2638546-seq_383-thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/man-a-machine/mia_SlideScan_006065_thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/epistle-of-othea/fmb-cb-0049_046r-thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/walter-crane-cartoons-for-the-cause/crane-cartoon-thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/a-corner-in-wheat/a-corner-in-wheat-thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/marian-wawrzeniecki/marian-wawrzeniecki-00011.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/monument-to-the-vanquished-peasants/vnderweysungderm00drer_0102-edit-thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/zetetic-astronomy/21523_1H-thumb.jpg?width=640&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/warburgs-werewolf-an-anamnesis/petitesmisres00balz_0353-edit.jpg?width=600&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-1a.jpg?height=453&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-2.jpg?height=438&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-3.jpg?height=386&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/prints-shop/prints-banner-4.jpg?height=445&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/banners/pdia-grid-banner-2880.jpg?width=2880&height=926&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/shop/oct_19_new_prints_00009.jpg?width=360&height=1200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/bugs-and-beasts-before-the-law/Trial_of_Pig.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/studies-on-twilight-phenomena-after-krakatoa/15193140-maximum-edit-close-up.jpeg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/cat-pianos-sound-houses-and-other-imaginary-musical-instruments/19046217944_f01db7df03_o.png?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/max-bruckner-s-collection-of-polyhedral-models-1900/27157894924_bdf2712f1d_o.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/persian-demons-from-a-book-of-magic-and-astrology-1921/figgy_prod_aa_44_14_aa441420ab5848cd9221f9c13f5ecd14_intermediate_file.jp2_.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/japanese-fireworks-catalogues/fireworks-comp-small.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/babb-photographs/Babb-41-crop.jpeg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/collections/a-19th-century-vision-of-the-year-2000/En_lan_2000_thumb.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/the-sound-and-the-story-exploring-the-world-of-paradise-lost/William-Blake-paradiselost-thumb.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pdr-assets.b-cdn.net/essays/emma-willard-maps-of-time/13233002-edit-small-2-thumb.jpg?aspect_ratio=200:200&width=200&height=200&blur=70&q=20",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/g/b9d4778be3d9/api.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/1p8xt/0x4AAAAAAERsJLaGXvPDuUcd/auto/fbE/new/flexible?lang=auto",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/turnstile/f/av0/rch/ypmr2/0x4AAAAAAERsJLaGXvPDuUcd/auto/fbE/new/compact?lang=auto",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.foxycart.com/checkout.publicdomainreview.org/foxycart.jsonp.sidecart.with-jquery.min.1795642926.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.foxycart.com/checkout.publicdomainreview.org/responsive_styles.1795642926.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2288480469:1795684822:UQHfJdtc6Vf4ieiz_AhEL3EVGuEu5kiNemoQaMsq85Q/a6080b66199eb275/CqfiefO7ouR8M18JBuIjjXs0p91udYD3LF2zLrrRwbAonZumzWsgFPsauyCCFizB31zTFEA7yGJRhjcVj6HP7y_CO9xw9CHaeF3TQ3scC7JzPqyU6eltYJisOci9JFbpVw",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2288480469:1795684822:UQHfJdtc6Vf4ieiz_AhEL3EVGuEu5kiNemoQaMsq85Q/a6080b66199fb275/CsudXCtGYX0p9l8V_E52LXtq-R2CAIZy1u2yJOQwzNU0YT8uRqPi39x3s7uGywjRZdgC1wEmWi3P0AQ9YP8km6M-j2uWnLSeXISWJVY9nmkYlBqu_SO2p29zoTUQsjLfxg",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://checkout.publicdomainreview.org/cart?cart=get&callback=jQuery1111034574075171792784_1795687208823&output=json&_=1795687208824",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6080b66199fb275/CsudXCtGYX0p9l8V_E52LXtq-R2CAIZy1u2yJOQwzNU0YT8uRqPi39x3s7uGywjRZdgC1wEmWi3P0AQ9YP8km6M-j2uWnLSeXISWJVY9nmkYlBqu_SO2p29zoTUQsjLfxg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6080b66199fb275/1795687210476/a3c8044365b36634eaf207f726c3604043092ec1be5a0985066d44f86b149a03/ChHwAzbuzcEThwKRwJYlt9_j9vUR5UfMMwAlcfJGx_feyIP4TJmI2G1sAjF7u7NT_HjxrdOxsjGDgfu-_5OZE2i2CaEzccEoR_Ilk_aftFJgXuCjdZDbz3jr6RpiUkoZGgIZqs5A51SFxyrVdjExP-85NY7atM9ObSjmo0WWzDKgxrF6BEMRjHAas0qrcdiGbYNdj52wWxUAV8yWiXiNIB2KSEyfkQPbmlhiHMbZzGv1lW2AT1hl9p-_87iPKaPz44K-c0pIhlyekveBhwlmMOzxYcLMM4wNAFC8rg7Jc2tBO_p83UTwNW8ifWc4yTv2n3s8_2T2rRY2t8ECad6wqWF4PgwsskShqS06joTR7FhNiiP0Jk1cas3WrAb8Eus3sy_hBcPXZdWIRaFnaptsuzuJcRotUKyrXyEOfJeFTelXuprzWr0PzqP1z_R2i5U9CBAFju2R-ungIOE1wFx5MH4cplJcuGabfWc_5ZS2u-Dhob1wuIddMNPHV3UxPg_Bz66T35uKf8OQ5i5-Luikad1pzpJvBeupnHy7SHA_kiCel8BdARKJ7M3kKs-ma0ffQq_VcTx9LrpHnW1HnbdIFGXeRKluucnS00MXFR915WUdWAOA37QzctaKT-o8vU3OC9Mj47pMfxk-GwZTFiMR",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://brunhild.challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/i/a6080b66199eb275/CqfiefO7ouR8M18JBuIjjXs0p91udYD3LF2zLrrRwbAonZumzWsgFPsauyCCFizB31zTFEA7yGJRhjcVj6HP7y_CO9xw9CHaeF3TQ3scC7JzPqyU6eltYJisOci9JFbpVw",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/pat/a6080b66199eb275/1795687210665/b82d7310ff2776015d09d97969aba92196699e45eb2d8a0e87e1cf679ded37bd/CjvEAL1dXW_iIdBpPBOWAynf6Aa_gwDD6g0F7KH6PXuIe-L2lgzBracym_6-DDTVWG7Y__6R9lgb4OhMrlkN9S6odXjIIwlvyf7yH_EMHEguGkI1CJ6b5DtZOMfJp_0aSJrz5YhaBUs22-SckzeeOh6nvGE6t5_MFk4yn6EaYFgY7xB2DhplWOZm30JfELgN7UNM88Rk68Z0iTV2yQLgGKvt41b_1GhjVXYDbs6O4Qb-wcf67pw1CFGTbc8qaCUf2ap2SPaYl81diMqmz57s1vB9cPmiApiEabdSPDD0CkchKCRn8uz4Nw_im-cacIG09ggzZP_H7-B9nOdZjP7b6hTO79ZS86UP3_oTHpXxv5GDJ7Z-q_GleHCE3zy09izq8Ntdw0MWXYLaPaF2OVWzpykIrWmBJPCBepA37J-cHcSgJaf76SfO4Z4Rmvx6jqi1uzXAkQs7fLM_pUWe94R01qwW6IVMOEWcPS6-G71cQXx6NPHjTRfX4dYKyFIbnT83xocehQUizA0pCaOuSwAKe7rNlN8L3sQzT-_ChPolWigu2IE8D0-jeAb9kHV0ZoqSn1i4PWFF2aTZVBbpVux2HkI0zKjXS__zU2vqZotMlX4vXxljOASdGfeiSVYbcchhakqchyvucFwIpotz",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a6080b66199eb275/1795687210666/Ch8M5dkHZMiECKq1kWwfQdDRVsTbAFrbmKFUYs4uVtmDZjxG-2S1o2f_qrAHA4FpQFmReQTZiAhQ4MnsOn14UlhbS6nGqUcCbrOl-AUHuBrX6-VzDF5r2L6QioHc38Gz3cPrLibFaYw3_GOAqsx1KLOeIbu39uVh0AUQZfeVEscE4eIVldHi5Bh_IWFKAPgQ40IXE6LpdRHe7xha-EdYCri-Ys4wkeckPb1_xxP8j7CaMsZYryhAszTlvnsnahjiyVs23a07D15hEgopsffazQo-yttB429iuyDRNfssjU5W6eaR8V9Nn4lqa3QZzdSLBPse4-Y2HOYy_XTQ-eHQFaxwrWDaJXpfTv3Kr5exEvKU5AQ_e23p4_ro0EuU2PVu_fv0dQ3Q9iLZuvArinp7Tv32t2iRL9wkv24S9XWgA3RXotgdjY6o5y1GAAbXtpZERXu-8MiY2wTTP0TZ5DW5sW9tsaferl2Bg4ffC45dPG8lHrsnMiXgrgDwQ_xLY6qElqAMwVZ2Xd8WG5uRGFnXjBX65nmWNGqghF_aAerxmoj-mZEpkuzsZcMKrAqVXnY_yRi4cx3786RTUUYDAW4",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/about/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/collections/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/subscribe/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/shop/fine-art-prints/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/about/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/subscribe/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/shop/fine-art-prints/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://publicdomainreview.org/page-data/collections/page-data.json",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/ci/a6080b66199fb275/1795687210482/CgSJKlSyWJO6ntXGNh1gEZoBy6iHVMmUUVgJGLDNGogCjeBc0HtDoz6SfASMd74pFR42j1Dwh55s7ZXW-jY-gPqoiWgoIR4cdhSxCU6R5Pe5wvGayLCwCwOrg27LBSBm9tOWdpHPO-6BqhZej96t6vqSOnvTgTh9LBRmfmgo8N47lWpamd06oG7diiAbNPZb-rFudtsBdl2EwfSIv5beiBsxVXjCj1v2yT4gFAqUsaRAIl0vvf6XKpzTys7yfiWkEP10U0POIJ1YzFo3BGNAsWSOqxmRB31Qfoz2L3_J5h9a8549y2kanefLsWXGD_bNaIiCvd8QV2W4MqbrDyC0yxXReUwZ2VmGbfeCbhfpSginOy_kBd_yacoR5lwMKjHJlkl7Rfso_I9cJiLEx4dvo6PmcZWm6ZOXAq3GOcbS-s2oOD5SV7wcJD4aGGvWLqi1byqRH16ThfvM6KAnHVNcReu4uhKfcf6vG2IwycxHUC2MxFzpRcYwbk7qnBSVJHSdgPBeoHY2VX3YfzpfedVtNa0wpy_ZBqHlV8JsUzCY4n3_dJjzLfwZxrndei5rdtbcCetIEYXgFNh3oWiFo73-",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2288480469:1795684822:UQHfJdtc6Vf4ieiz_AhEL3EVGuEu5kiNemoQaMsq85Q/a6080b66199eb275/CqfiefO7ouR8M18JBuIjjXs0p91udYD3LF2zLrrRwbAonZumzWsgFPsauyCCFizB31zTFEA7yGJRhjcVj6HP7y_CO9xw9CHaeF3TQ3scC7JzPqyU6eltYJisOci9JFbpVw",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/cdn-cgi/challenge-platform/h/g/fo/2288480469:1795684822:UQHfJdtc6Vf4ieiz_AhEL3EVGuEu5kiNemoQaMsq85Q/a6080b66199fb275/CsudXCtGYX0p9l8V_E52LXtq-R2CAIZy1u2yJOQwzNU0YT8uRqPi39x3s7uGywjRZdgC1wEmWi3P0AQ9YP8km6M-j2uWnLSeXISWJVY9nmkYlBqu_SO2p29zoTUQsjLfxg",
+      "method": "POST",
+      "party": "third-party",
+      "tracker_match": false
+    }
+  ],
+  "cookies": [
+    {
+      "name": "fcsid",
+      "domain": "checkout.publicdomainreview.org",
+      "expires_utc": "2026-12-26T10:00:09.463659+00:00"
+    },
+    {
+      "name": "fcsid",
+      "domain": ".publicdomainreview.org",
+      "expires_utc": "2026-12-26T10:00:09.467679+00:00"
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+{
+  "group": "tranco",
+  "domain": "99percentinvisible.org",
+  "tranco_rank": 38501,
+  "measured_utc": "2026-11-26T10:12:16.405186+00:00",
+  "website": "https://99percentinvisible.org/",
+  "final_url": "https://99percentinvisible.org/",
+  "http_status": 200,
+  "navigation_error": "",
+  "total_requests": 64,
+  "first_party_requests": 44,
+  "third_party_requests": 20,
+  "distinct_third_party_domains": 8,
+  "tracker_matches": 3,
+  "cookies_sampled_utc": "2026-11-26T10:12:22.339271+00:00",
+  "total_cookies": 1,
+  "first_party_cookies": 1,
+  "third_party_cookies": 0,
+  "session_cookies": 0,
+  "persistent_cookies": 1,
+  "median_remaining_lifetime_seconds": 31535995.66,
+  "max_remaining_lifetime_seconds": 31535995.66,
+  "third_party_domains": [
+    "buysellads.com",
+    "cloudflareinsights.com",
+    "cookielaw.org",
+    "googletagmanager.com",
+    "iconify.design",
+    "onetrust.com",
+    "sumo.com",
+    "wp.com"
+  ],
+  "requests": [
+    {
+      "url": "https://99percentinvisible.org/",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/styles/main-a27ca3f0c9.css",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/plugins/breeze/assets/js/js-front-end/breeze-prefetch-links.min.js?ver=2.6.5",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/99pi_logo_text.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/icon-play.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/icon-pause.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/lg-arrow-right.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/99PI_DonateModalImage.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/99PI_NewsletterModalImage_v2.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-includes/js/comment-reply.min.js?ver=7.1.5",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/scripts/playlist-acdd0d490a.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/scripts/main-a4f5a24a94.js",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://stats.wp.com/e-202648.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/e98eb700-162f-4d04-bc18-a84822343efc/e98eb700-162f-4d04-bc18-a84822343efc.json",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://load.sumo.com/",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://www.googletagmanager.com/gtm.js?id=GTM-PCLXBP",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/grid-pattern.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/chevron-down.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/ext-arrow-black.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Raleway-500.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/11/IMG_2408-728x380.jpeg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/09/025-100objects-beaded-moccasin-art-r1-1920x1080-1-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/11/WEBSITE-1-400x400.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/10/024-100objects-white-house-solar2-1920x1080-1-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/11/IMG_2181-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/09/023-100objects-goldcoins-1920x1080-1-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/11/WEBSITE-400x400.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/09/022-100objects-aol-disc-1920x1080-1-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/10/WEBSITE-1-400x400.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/09/021-100objects-window-1920x1080-1-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/10/Guggenheim-Rerelease_V2-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/10/IMG_1247-400x400.jpeg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/10/WEBSITE-400x400.png",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/images/ext-arrow.svg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Open-Sans-regular.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Raleway-900.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Slabo-13px-regular.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Raleway-700.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Open-Sans-700.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Open-Sans-600.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/Open-Sans-600italic.woff2",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/themes/invisible/dist/fonts/fontawesome-webfont.woff2?v=4.5.0",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2025/03/PODCASTSPLUS-scaled-e1750203894569-300x150.jpg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2016/01/Carver-March-2013-Only-do-this-if-you-give-me-a-dollar.mp3",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://geolocation.onetrust.com/cookieconsentpub/v1/geo/location",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://api.iconify.design/simple-icons.json?icons=bluesky%2Cdiscord%2Cinstagram%2Creddit%2Cthreads%2Ctiktok%2Cyoutube",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://pixel.wp.com/g.gif?v=ext&blog=105481272&post=7448&tz=-8&srv=99percentinvisible.org&j=1%3A16.4&host=99percentinvisible.org&ref=&fcp=828&rand=0.669969132535219",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/wp-content/uploads/2026/11/IMG_2408-300x157.jpeg",
+      "method": "GET",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/otBannerSdk.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://s3.buysellads.com/ac/bsa.js",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": true
+    },
+    {
+      "url": "https://cdn.cookielaw.org/consent/e98eb700-162f-4d04-bc18-a84822343efc/019fb9d6-bdbb-78d1-8784-59053ee0033b/en.json",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://99percentinvisible.org/cdn-cgi/rum?",
+      "method": "POST",
+      "party": "first-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otFlat.json",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/v2/otPcPanel.json",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/scripttemplates/202606.2.0/assets/otCommonStyles.css",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_close.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/ot_guard_logo.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/613d75ce-3c5b-4623-bcef-a0d3694b4214/bf4ae24d-5943-447c-b877-b2d51014c1d9/99f44d86-2f61-4b30-ac59-6bb3ee62db1c/SiriusXM-White.png",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    },
+    {
+      "url": "https://cdn.cookielaw.org/logos/static/powered_by_logo.svg",
+      "method": "GET",
+      "party": "third-party",
+      "tracker_match": false
+    }
+  ],
+  "cookies": [
+    {
+      "name": "OptanonConsent",
+      "domain": ".99percentinvisible.org",
+      "party": "first-party",
+      "type": "persistent",
+      "expires_utc": "2027-11-26T10:12:18+00:00"
+    }
+  ]
+}
